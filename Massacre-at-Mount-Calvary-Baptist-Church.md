@@ -259,7 +259,7 @@ Once the SotC announce they have taken control of the property it will be safe t
      - The Creator cannot be killed, He has stepped in for both Micah and TomTom several times each when they were going to endure an exceptionally brutal death at the hands of the CIA. They merely wake up from a sleep somewhere else on Earth. 
      - The Creator does not ever allow His SotC to not complete a mission. 
 * How did they project men outside the windows of the church?
-     - Micah sees this daily at his apartment at Legacy at Riverdale. He made a video, not the best example but pay attention to the area at the end of the broken blinds. [View it on YouTube](https://youtu.be/XVPIx8uZz2M?si=UfCDvHf78ja7wqHu)
+     - Micah sees this daily at his apartment at Legacy at Riverdale.
 
 ***  
 _**Editor’s Notes:** The narrative you have read is true. If you do not believe it, you need to pray to ask if it’s true if you still don’t believe it, call the Kentucky State Police and asked them  the average number of people who typically go missing a month in Kentucky and then ask him how many African-Americans went missing Sunday, April 2, 2023 from the Lexington area._
