@@ -157,7 +157,15 @@ The videos produced for Facebook are made on other days of the week and publishe
 
 The SotC have learned that at least ten funerals were held at Mount Calvary Baptist Church but they were held to kill any person who came to pay their respects.  The funerals are not announced in the obituaries and are not for any one person.
 
-Anyone who calls the church inquiring about a missing loved one is told of their funeral.  The funeral date is given and when the mourner arrives at the church they are killed.  This is being done to silence anyone with a missing friend or loved one.  The SotC advise everyone to not call the church, and only attend a funeral after verifying the death with a minimum of 1) the hospital or coroner, 2) a reputable funeral home, 3) an obituary in the Lexington-Herald Leader, and 4) the cemetery where they are to be interred.  
+Anyone who calls the church inquiring about a missing loved one is told of their funeral.  The funeral date is given and when the mourner arrives at the church they are killed.  This is being done to silence anyone with a missing friend or loved one.  The SotC advise everyone to not call the church, and only attend a funeral after verifying the death and funeral plans with a minimum of:
+- verify the death with the hospital or county coroner;
+- a reputable funeral home (make sure the person you’re talking to has been there at least two years, ask for a church reference);
+- an obituary that is PRINTED in the Lexington-Herald Leader or your local newspaper. Do not accept any online obituary (ie. legacy.com or a funeral home);
+- verify the cemetery where the decedent is to be interred. 
+
+If you can verify a death and have verified the arrangements, if you choose to go to the funeral notify others where you are going and send them a link to this page. Advise your contacts that if you do not return to NOT file a missing persons report or contact the police as their lives may be in danger if they do so. 
+
+The SotC, specifically Micah states, “Mount Calvary has its last sermon and it’s last hymn was sung, I’m sure it will hear lots of prayers in the years to come but no one should expect anything but an attempt to attract friends and loved ones from those who are illegally occupying our church and preying on unsuspecting churchgoers or services attendees.”
 
 ### 40th Pastoral Anniversary
 
