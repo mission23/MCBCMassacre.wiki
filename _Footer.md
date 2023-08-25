@@ -1,0 +1,1 @@
+We urge you to #PrayToVerify anything you read on this Wiki. 
