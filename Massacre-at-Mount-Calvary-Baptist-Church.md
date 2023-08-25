@@ -232,6 +232,7 @@ The correspondence between Micah and the CIA's ran church follows, the SotC has 
     - [[Read Order (PDF)]](https://github.com/Mission23/MCBCMassacre/blob/base/assets/pdf/20230731_served_oop.pdf)
 
 ### Response from Mount Calvary Missionary Baptist, Inc.
+![mcmbc_letterhead](https://github.com/Mission23/MCBCMassacre/assets/140252803/2eee68e2-0184-463e-be1e-f45a617c3818)
 ![doc_20230506_mbmbc_response](https://github.com/Mission23/MCBCMassacre/assets/140252803/0c05bf18-30dc-43cc-8cbf-687157a15d43)
 ### Cease & Desist from Attorney for "Church"
 ![doc_griffin_cease_desist](https://github.com/Mission23/MCBCMassacre/assets/140252803/24148a11-c839-4a1e-9567-ddced806a0f8)
