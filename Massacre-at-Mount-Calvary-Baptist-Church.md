@@ -190,9 +190,13 @@ Micah furthers, “Most Christians spell it Immanuel.”
 
 ## Motive
 
-While the operation's name is based on a racist stereotype and racial epithets were used during the massacre Micah does not believe, and the Creator has confirmed, it was not racially motivated.  The massacre at Mount Calvary was continuing a cover up of the CIA’s misdeeds in Sandy Hook, TN.  In order to never have those misdeeds known, the CIA has to completely erase Micah’s family and anyone who may know them.    
+While the operation's name is based on a [racist stereotype](https://en.wikipedia.org/wiki/Fried_chicken_stereotype) (Wikipedia) and racial slurs were used during the massacre Micah does not believe, and the Creator has confirmed, it was not racially motivated.  The massacre at Mount Calvary was continuing a cover up of the CIA’s misdeeds in Sandy Hook, TN.  In order to never have those misdeeds known, the CIA has to completely erase Micah’s family and anyone who may know them.    
 
 Micah’s mother, Patricia Ann Crawley Williams, was a longtime member of Mount Calvary Baptist Church and very active there. For a long time she was on the usher board and read the church announcements, putting her in front of thousands of worshipers over the years both from Mount Calvary and visiting congregations. 
+
+Micah himself has had all of his identity documents stolen from his apartment twice.  Previously the CIA made it impossible to obtain his birth certificate.  His bank accounts have been commandeered by CIA personnel posing as friends.
+
+His family has been practically erased.  The family's very large farm in Sandy Hook has been illegally sold and the once unincorporated city is now considered a neighborhood of neighboring Mount Pleasant.  The families cemetery was dug up, gravestones and caskets pulverized.  A church, Orr Chapel, on the family's land was destroyed and all of it's members were located and killed.  Micah does not know of any family members who attended the church, it predated the families purchase of the farm (over 125 years ago).  The church at one time served as a one-room school house, which his mother and siblings attended.  The one room school provided a primary education for that generation, afterwards they went on public high schools. 
 
 ## Taking Back The Church
 
@@ -216,7 +220,7 @@ The correspondence between Micah and the CIA's ran church follows, the SotC has 
 
 * ["Rev. Dr. Felix G. Williams, III" of Mount Calvary Missionary Baptist Church, Inc. responds to Micah.](https://github.com/Mission23/MCBCMassacre/blob/base/assets/pdf/20230506_mcmbc_response.pdf)
     - _"Word Soup"_ at the beginning of letter doesn't sound like anything ever said at the church.
-    - Letterhead shows: a visiting choir in the choir stand, an open baptismal, and the top of the original organ it its original place. [[Logo (PNG Image)]](https://github.com/Mission23/Mission23/blob/master/assets/Letterhead.png)
+    - Letterhead shows: a visiting choir in the choir stand, an open baptismal, and the top of the original organ it its original place. (See below)
     - [[Read Letter (PDF)]](https://github.com/Mission23/MCBCMassacre/blob/base/assets/pdf/20230506_mcmbc_response.pdf)
 
 * [Attorney Yavon L. Griffin sends a Cease & Desist to Micah.](https://github.com/Mission23/MCBCMassacre/blob/base/assets/pdf/20230526_griffin_cease_and_desist.pdf)
