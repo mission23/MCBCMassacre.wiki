@@ -208,29 +208,33 @@ Micah has stated since the first letter was written, that upon receiving a DNA t
 
 The correspondence between Micah and the CIA's ran church follows, the SotC has placed copies of it in the repository which you can, and should, view by clicking the link below the summaries.
 
-* Micah writes to Rev. Dr. Felix G. Williams, III 
+* [Micah writes to Rev. Dr. Felix G. Williams, III](https://github.com/Mission23/MCBCMassacre/blob/base/assets/pdf/20230506_kew_mcbc_letter.pdf)
     - Expressed concern for the church.
     - Took action as member, objecting to property transfers.
     - Removed pastor, associate pastors and deacons until DNA test.
-    - [[Read the Letter (PDF)]](https://github.com/Mission23/mcbcmf/blob/base/assets/Correspondence/20230506-LetterToMCBC.pdf)
+    - [[Read the Letter (PDF)]](https://github.com/Mission23/MCBCMassacre/blob/base/assets/pdf/20230506_kew_mcbc_letter.pdf)
 
-* "Rev. Dr. Felix G. Williams, III" of Mount Calvary Missionary Baptist Church, Inc. responds to Micah.
+* ["Rev. Dr. Felix G. Williams, III" of Mount Calvary Missionary Baptist Church, Inc. responds to Micah.](https://github.com/Mission23/MCBCMassacre/blob/base/assets/pdf/20230506_mcmbc_response.pdf)
     - _"Word Soup"_ at the beginning of letter doesn't sound like anything ever said at the church.
     - Letterhead shows: a visiting choir in the choir stand, an open baptismal, and the top of the original organ it its original place. [[Logo (PNG Image)]](https://github.com/Mission23/Mission23/blob/master/assets/Letterhead.png)
-    - [[Read Letter (PDF)]](https://github.com/Mission23/mcbcmf/blob/base/assets/Correspondence/20230506-ResponseToKEW.pdf)
-    
-* Attorney Yavon L. Griffin sends a Cease & Desist to Micah. 
-    - [[Read the Letter (PDF)]](https://github.com/Mission23/mcbcmf/blob/base/assets/Correspondence/20230526-CeaseAndDesist.pdf)
+    - [[Read Letter (PDF)]](https://github.com/Mission23/MCBCMassacre/blob/base/assets/pdf/20230506_mcmbc_response.pdf)
 
-* Micah responds to Attorney Yavon L. Griffin. 
-    - [[Read the Letter (PDF)]](https://github.com/Mission23/mcbcmf/blob/base/assets/Correspondence/20230629-ResponseToCeaseAndDesist.pdf)
+* [Attorney Yavon L. Griffin sends a Cease & Desist to Micah.](https://github.com/Mission23/MCBCMassacre/blob/base/assets/pdf/20230526_griffin_cease_and_desist.pdf)
+    - [[Read the Letter (PDF)]](https://github.com/Mission23/MCBCMassacre/blob/base/assets/pdf/20230526_griffin_cease_and_desist.pdf)
 
-### Order of Protection Served
+* [Micah responds to Attorney Yavon L. Griffin.](https://github.com/Mission23/MCBCMassacre/blob/base/assets/pdf/20230629_kew_cease_and_desist_response.pdf)
+    - [[Read the Letter (PDF)]](https://github.com/Mission23/MCBCMassacre/blob/base/assets/pdf/20230629_kew_cease_and_desist_response.pdf)
 
-* Micah was served with an Order of Protection.
-    - [[Read Order (PDF)]](https://github.com/Mission23/mcbcmf/blob/base/assets/Correspondence/20230731-ReceivedOOP.pdf)
+* [Micah was served with an Order of Protection.](https://github.com/Mission23/MCBCMassacre/blob/base/assets/pdf/20230731_served_oop.pdf)
+    - Received by Clayton County Sheriff's Deputy moments after committing a PDF of Cease & Desist letter (converted from HEIC format)
+    - From Fayette County Sheriff. Something Micah (from neighboring Jessamine County) never heard of, Lexington only has police.
+    - Micah unable to find any court hearing.  The website didn't look like an true court's website.
+    - [[Read Order (PDF)]](https://github.com/Mission23/MCBCMassacre/blob/base/assets/pdf/20230731_served_oop.pdf)
 
-Micah was served an [Order of Protection](https://github.com/Mission23/mcbcmf/blob/base/assets/Correspondence/20230731-ReceivedOOP.pdf) by an individual who appeared to be law enforcement.  Micah believes the Order of Protection is falsified, it was served merely seconds after he committed some data to the public respository and was unable to find any court date in online searches.  Furthermore, Micah, who was raised in Nicholasville, KY (next door to Lexington) is unaware of a Fayette County Sheriff, since all of Fayette county is Lexington and there's only the Lexington-Fayette Urban County Government, and the Lexington Police Department is the only law enforcement he's ever known there.
+### Response from Mount Calvary Missionary Baptist, Inc.
+![doc_20230506_mbmbc_response](https://github.com/Mission23/MCBCMassacre/assets/140252803/0c05bf18-30dc-43cc-8cbf-687157a15d43)
+### Cease & Desist from Attorney for "Church"
+![doc_griffin_cease_desist](https://github.com/Mission23/MCBCMassacre/assets/140252803/24148a11-c839-4a1e-9567-ddced806a0f8)
 
 ## Warning 
 
