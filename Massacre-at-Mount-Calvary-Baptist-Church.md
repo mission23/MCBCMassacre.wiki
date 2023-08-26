@@ -279,7 +279,7 @@ _The City of Lexington and Lexington-Fayette Urban County Government should not 
 ***
 ## Contact Information 
 
-If you want to contact Micah you must use Wire. [Click here for his profile and info on how to download Wire.](https://account.wire.com/user-profile/?id=1CFBE1AC-E293-40D5-A38F-1E165D3DE50D) The Creator forbids the use of any other secret messaging apps. 
+If you want to contact Micah you must use Wire. [Click here for his profile and info on how to download Wire.](https://account.wire.com/user-profile/?id=1CFBE1AC-E293-40D5-A38F-1E165D3DE50D) The Creator forbids the use of any other secret messaging apps. Micah says, "If you request the SotC to use Signal, Telegram or WhatsApp for their respective encryption, we will simply recommend using your phone's native SMS app, or just having coffee in an NSA break room with the NSA staffer at the table with us--in the end, its all the same."
 
 ***
 ## Unwritten
@@ -305,6 +305,6 @@ Everything below is incoming and will become part of this entry or related entri
     - "What were the things the announcer said year after year?"
     - "What was the song that he always played?"
 * Stuart would have never called the event the "Jessamine County Fair" as Kick Bootie was only in town every year for the "Jamboree," a lifelong resident of Jessamine County, we only know it as the "Jessamine Jamboree" or "Jamboree."  If they were to change the name a thousand times, true folks from Jessamine County only call it the "Jessamine Jamboree."
-* The photo is not of the Jessamine Jamboree either, in fact the photo came from nowhere in Jessamine County.  The Jamboree was held in the parking lot of K-Mart, then Kroger.  We've never had this grocery store in Jessamine County.
+* The photo is not of the Jessamine Jamboree either, in fact the photo came from nowhere in Jessamine County.  The Jamboree was held in the parking lot of K-Mart, then Kroger.  We've never had a Food Depot in Jessamine County.
 ![IMG_0214](https://github.com/Mission23/Mission23/assets/140252803/5427688c-0436-42b5-93ba-56d2e1907c0e)
 
