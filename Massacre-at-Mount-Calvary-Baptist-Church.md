@@ -279,7 +279,9 @@ _The City of Lexington and Lexington-Fayette Urban County Government should not 
 ***
 ## Contact Information 
 
-If you want to contact Micah you must use Wire. [Click here for his profile and info on how to download Wire.](https://account.wire.com/user-profile/?id=1CFBE1AC-E293-40D5-A38F-1E165D3DE50D) The Creator forbids the use of any other secret messaging apps. Micah says, "If you request the SotC to use Signal, Telegram or WhatsApp for their respective encryption, we will simply recommend using your phone's native SMS app, or just having coffee in an NSA break room with the NSA staffer at the table with us--in the end, its all the same."
+If you want to contact Micah you must use Wire. [Click here for his profile and info on how to download Wire.](https://account.wire.com/user-profile/?id=1CFBE1AC-E293-40D5-A38F-1E165D3DE50D) 
+
+The Creator forbids the use of any other secret messaging apps. Micah says, "If you request the SotC to use Signal, Telegram or WhatsApp for their respective encryption, we will simply recommend using your phone's native SMS app, or just having coffee in an NSA break room with the NSA staffer at the table with us--in the end, its all the same."
 
 ***
 ## Unwritten
