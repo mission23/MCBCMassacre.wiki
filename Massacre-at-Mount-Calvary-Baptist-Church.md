@@ -6,7 +6,7 @@ _“A massacre is the killing of a large number of people, especially those who 
  
 ![IMG_0117](https://github.com/Mission23/Mission23/assets/140252803/5b61181a-de0c-4cf3-be46-9bb34b398e55)
 
-Mount Calvary Baptist Church in Lexington, KY is the site of the United States’ largest massacre ever, the largest massacre to occur within a church ever, and it continues today in an a systematic effort by the CIA and the US government to cover it up using mock funerals of those killed in the massacre.  Today's victims are not always affiliated with the church, nor the victims of the first Sunday attack.
+A small church on Todds Road in Lexington, KY is the site of the largest massacre in US history.  It began during morning services the first Sunday in April when everyone inside was killed and continues through the use of reported funerals where mourners are killed upon entry. Anyone who visits the church is killed and persons who merely report their loved ones missing after attending a service there are identified, located and murdered. 
 
 More than 125 men, women and children were killed that Sunday, and over 1,000 lives in total have been killed. 
 
