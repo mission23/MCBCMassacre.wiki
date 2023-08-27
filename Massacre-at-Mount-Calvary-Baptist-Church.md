@@ -173,6 +173,11 @@ The CIA conducted an effort to eliminate any remaining associates of Mount Calva
 
 Micah has said several times that the church was a "family operation" and believes the CIA used this "Pastoral Anniversary" as a way to validate the charade and it's impersonators.  Micah's mother and sister had been living in Alabama, active members of a very large church.  The church's name is being withheld intentionally.
 
+In February, Micah posted on Facebook that no one should meet with him under any circumstances until they spoke with him by phone and verified his identity. Micah stands by this, the Creator does also agree, no one should meet with Micah until they verify it is him over the phone, video is preferred. 
+
+![IMG_0357](https://github.com/Mission23/MCBCMassacre/assets/140252803/436a317b-dc4a-4ac3-9ea3-c648d8708114)
+
+
 Micah couldn't help but to notice the pastor at the lectern, that actor bear a strong resemblance to a much heavier Micah,                                       the one most people in central Kentucky would remember.
 
 The Creator advises the photoshoot was held on Saturday August 19, 2023 before the announced event.  Regardless of the SotC's efforts to warn the publc, about 50 people were killed at the church on Sunday August 20, 2023.  The CIA's cycle continues as they located and killed all of those who filed missing persons reports for victims killed at the church who visited for the Pastoral Anniversary.
