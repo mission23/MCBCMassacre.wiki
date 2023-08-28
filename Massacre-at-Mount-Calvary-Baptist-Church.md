@@ -1,6 +1,6 @@
 [Return to the #Mission23 hub](https://github.com/Mission23/) - [#Mission23 Wiki](https://github.com/Mission23/Mission23/wiki/)
 ***
-**WARNING:  Before you call the church, you need to read this entire entry.  Your life depends on it.  The SotC are concerned that anyone who entering the church will be killed.  Do not attend a funeral at the church, they are being used to kill those who attend, and those who report victims missing are told of the next bogus funeral or located and killed elsewhere.**
+**WARNING:  Before you call the church, you need to read this entire entry.  Your life depends on it.  The SotC are concerned that anyone who enter the church will be killed.  Do not attend a funeral at the church, they are being used to kill those who attend, and those who report victims missing are told of the next bogus funeral or located and killed elsewhere.**
 
 **This a developing article and covers an ongoing event.  The SotC recommend reloading before reading.**
 ***
@@ -42,49 +42,53 @@ CIA personnel quietly entered the church through the exterior doors in the back 
 
 A projection was then put on every stained glass window of the sanctuary. The projection made it appear as though dozens of men were standing outside of each window and the church was surrounded. 
 
-The already startled congregation then heard Annie’s voice, instructing everyone to remain seated and that they were conducting a law enforcement action.  A loud noise then caused most of the congregation to jump to their feet and turn towards the vestibule where they seen the entering personnel. The personnel were dressed in all black.
+The already startled congregation then heard Annie Jacobsen’s voice, instructing everyone to remain seated and that they were conducting a law enforcement action.  A loud noise then caused most of the congregation to jump to their feet and turn towards the vestibule where they seen the entering personnel. The personnel were dressed in all black.
 
-Many of the congregants felt threatened and were certain it was not law enforcement. Some attempted to call 911 from their mobile phones and their calls were answered, but not by Lexington-Fayette Urban County Government. The CIA utilized mobile cellular equipment, commonly called a COW (Cell On Wheels), which are used when a cell tower has been impaired or is in operation. The moment the COW was powered up, mobile phones connected to the highest powered signal, which were not the typical cell tower but the COW. 
+Many of the congregants felt threatened and were certain it was not law enforcement. Some attempted to call 911 from their mobile phones and their calls were answered, but not by Lexington-Fayette Urban County Government. The CIA utilized mobile cellular equipment, commonly called a COW (Cell On Wheels), which are used when a cell tower has been impaired or is in operation. The moment the COW was powered up, mobile phones connected to the highest powered signal, the COW,  which were not the typical cell tower or network, but the pseudo-network provided by the CIA that day. 
 
-The COWs were not connected to the available cellular networks that provide coverage the to the church. Micah, who has spent most of his professional career as an Internet Protocol Engineer with companies like textPlus and 373K specializes in Voice over IP and has worked alongside cellular providers like TMobile made an educated guess as to what happened to the calls. “With the phones homed to the COW, any dialed number would be handled by the COWs onboard RF equipment. What would normally route over the back haul connection or the connection to the cellular networks, they could just hand off to equipment in the truck. You can download software from the web and, for me, it would take less than an hour to configure a soft switch to handle calls made to 911. Spending no money on a terminating carrier just playing a recording is simple, and routing those calls to another number once in the switch would take a couple bucks, a high speed Internet connection and about two more minutes of configuration.”  The Creator says, they did just that and sent the calls to mobile phones. 
+The COWs were not connected to the available cellular networks that provide the coverage to the church. Micah, who has spent most of his professional career as an Internet Protocol Engineer with companies like textPlus and 373K specializes in Voice over IP and has worked alongside cellular providers like TMobile, made an professional guess as to what happened to the calls. “With the phones homed (connected) to the COW, any dialed number would be handled by the COWs onboard radio equipment. What would normally route over the back haul connection or the connection to the cellular networks, they could just hand off to equipment in the truck. You can download software from the web and, for me, it would take less than an hour to configure a soft switch to handle calls made to anything. Spending no money on a terminating carrier just playing a recording is simple, and routing those calls to another number once in the switch would take a couple bucks, a high speed Internet connection and about two more minutes of configuration.”  
 
-They Asterisk, the most popular open source soft switch, and Flowroute for terminating calls. “All they needed was a credit card, they didn’t even need to make a phone call to get that setup. Flowroute would have never known what was going on, it’s just calls to a non-emergency number. From Flowroute’s vantage point, no one has called 911. Just a call to a mobile phone number.”
+The Creator says, they did just that for 911 and sent the calls to mobile phones. All other calls just failed with no recording. All SMS and Internet traffic was dropped or blocked. 
 
-Whither calls to 911 were answered by individuals who were not in a PSAP and were told to pretend as if they were sending help, but otherwise ignore the pleas for it.  Callers provided address information, a description of the activity inside and call back numbers and were told emergency services were en-route and hung up on—-something never done by actual 911 call takers. 
+They used Asterisk, the most popular open source soft switch, and Flowroute for terminating (completing) calls. “All they needed was a credit card, they didn’t even need to make a phone call to get that setup. Flowroute would have never known what was going on, it’s just calls to a non-emergency number. From Flowroute’s vantage point, the leg of the call they’re handling, no one has called 911. They wouldn’t seen that. Just a call to a mobile phone number.”
+
+Calls to 911 were answered by individuals who were not in a PSAP (Public Safety Answering Point), some of them were not trained in 911 call handling.  They were told for the operation to pretend as if they were sending help, but otherwise ignore the pleas for it.  
+
+911 callers provided address information, a description of the activity inside the church and call back numbers. They were told emergency services were en-route and hung up on—-something never done by actual 911 call takers. 
 
 Members of the congregation were pulled, sometimes after being chased around the sanctuary, to the front of the church, in a two by two manner, and beheaded using chainsaws at the piano and organ’s benches. 
 
-The bodies of those slain were placed in the baptismal which had chemicals added to the existing water to chemically cremate them. 
+The bodies of those slain were placed in the baptismal which is at the front of the church. The baptismal’s water had a formulation added to it which made it chemically cremate the bodies. 
 
 ### “Frying Chicken”
 
 The initial operation is referred to by the CIA and others as “Frying Chicken.” 
 
-Just as chicken that is frying can seemingly fight you back (with hot grease splattering), so can human beings when their sanctuary is invaded and lives threatened.
+The moniker was applied to the operation after the fact because the congregants did fight for their lives. 
 
 ### Securing Micah
 
-Micah, then Kelvin Williams, was arrested for shoplifting in Riverdale, GA in the early morning hours of April 2nd, 2023. Charges for shoplifting were never filed. 
+Micah, whose government name is Kelvin Williams, was arrested for shoplifting in Riverdale, GA after shopping at the Texaco in the early morning hours of April 2nd, 2023. He was stopped while walking home. Charges for shoplifting were never filed. 
 
-He was booked into Clayton County jail, in a scene that he calls, “unique.” There were practically no other detainees which he seen in booking for a county that is rather large, has a huge police presence, and holds the world’s busiest airport, Hartsfield-Jackson Atlanta International Airport (ATL).
+He was booked into Clayton County jail, in a scene that he calls, “unique.” There were practically no other detainees to be seen in booking for a county that is rather large, has a huge police presence, and holds the world’s busiest airport, Hartsfield-Jackson Atlanta International Airport (ATL).
 
-During booking, a well choreographed event, he encountered the CIA’s typical harassment jokes, torment, a TomTom lookalike, a “TB skin test” unlike any he’d ever had before that caused a small bleed. The material that escaped was so weird he tried to keep it with his property on a gauze pad sealed in a tied rubber glove for review outside of the jail. The jail refused to let him place it in his about to be sealed property bag, which wouldn’t be opened again except by him upon release.
+During booking, described by Micah as a well choreographed event, he encountered the CIA’s typical harassment jokes, torment through artwork of murdered friends and family and comments, a TomTom lookalike. He received a “TB skin test” unlike any he’d ever had before that caused a small bleed. The material that escaped was so weird he tried to keep it with his property on a gauze pad sealed in a tied rubber glove for review outside of the jail. The jail refused to let him place it in an about to be sealed property bag, which wouldn’t be opened again except by him upon release.
 
 Finally, a strip search tailor-made for him. No body cavity search performed, just a front and center visual inspection by at least three CIA employees, one posing as a guard, the other two inmate trustees. 
 
-After booking Micah walked with another CIA employee posing as an inmate unescorted through the entire length of a long service corridor to an housing unit at the far end. Once there was shown to an already overcrowded two-man cell, told to sleep on the floor between the perpendicular to the toilet against the wall, his body was partially exposed but head and torso under the lower bunk. 
+After booking Micah walked with another CIA employee posing as an inmate unescorted through the entire length of a long service corridor to an housing unit at the far end. Once there, he was shown to an already overcrowded two-man cell, told to sleep on the floor, between the toilet and the bottom bunk. His body was partially exposed but head and torso under the lower bunk. 
 
-Micah spent the night in a cell, with constant visitors, with gnats and similar sized flying and crawling insects, chemicals smells he couldn’t identify the source of, and possibly gases. The Creator confirmed for Micah, the arrest was just an elaborate hit. Micah says, they had an art installation made under the bed, but could never really make out the scene. 
+Micah spent the night in a cell, with constant visitors, with gnats and similar sized flying and crawling insects, chemicals smells he couldn’t identify the source of, and possibly gases. The Creator confirmed for Micah, the arrest was just an elaborate series of hits. Micah says, they had an art installation under the bed, but could never really understand what it was depicting. 
 
-Shortly before noon, Micah estimates, he was rushed out of Clayton County, encountering not a single true inmate through the entire process and handed over to a waiting DeKalb County Sheriff’s Deputy. After being placed in his SUV Micah started the long ride to DeKalb County Detention Center. 
+Shortly before noon, Micah estimates, he was rushed out of Clayton County, encountering not a single true inmate through the entire process and handed over to a waiting DeKalb County Sheriff’s Deputy. After being placed in his SUV, Micah started the long ride to DeKalb County Detention Center. 
 
-While the Deputy appeared to verify the warrant, Micah again endured a sustained attack from either cloaked individuals whom he could not see or from outside and/or above the vehicle. Micah seen and felt numerous lasers. The lasers are not for pointing, but killing. Micah has experienced them before beginning in the Des Moines airport, where he was hit in the heart by what appeared to be a passing traveler. 
+While the Deputy appeared to verify the warrant, Micah began enduring a sustained attack from either cloaked individuals, whom he could not see or from outside and/or above the vehicle. Micah seen and felt numerous lasers. The lasers are not for pointing, but killing. Micah has experienced them before beginning in the Des Moines airport, where he was hit in the heart by what appeared to be a passing traveler. 
 
 ![IMG_0228](https://github.com/Mission23/Mission23/assets/140252803/bc3e2ba6-6187-433f-9496-3ff58153cdfe)
 
-After arriving at the DeKalb County Detention Center Micah asked the Deputy if he could use his phone while still seated in the car.  He sent out a tweet and contacted one of his "program managers" (that assisted him while homeless and obtaining his apartment at Legacy) to let her know that he was arrested and his dog was locked in his apartment.
+After arriving at the DeKalb County Detention Center, Micah asked the Deputy if he could use his mobile phone while still seated in the car.  He sent out a tweet and contacted one of his "program managers" who had assisted him while homeless with obtaining his apartment at Legacy, to let her know that he was arrested and his dog was locked in his apartment.
 
-According to the Creator, shortly after Micah was inside the detention center, Micah's program manager, "Tracy", notified Jacobsen that Micah was in custody and secure.  That is when Jacobsen launched the attack.
+According to the Creator, shortly after Micah was inside the detention center, Micah's program manager, "Tracy", notified Jacobsen that Micah was in custody and secure.  That is when Jacobsen launched the attack, by sending a message using TextNow to the personnel waiting outside. 
 
 ## The Ongoing Massacre 
 
