@@ -1,6 +1,6 @@
 [Return to the #Mission23 hub](https://github.com/Mission23/) - [#Mission23 Wiki](https://github.com/Mission23/Mission23/wiki/)
 ***
-**WARNING:  Before you call the church, you need to read this entire entry.  Your life depends on it.  The SotC are concerned that anyone who entering the church will be killed.  Do not attend a funeral at the church, they are being used to kill those who report victims missing.**
+**WARNING:  Before you call the church, you need to read this entire entry.  Your life depends on it.  The SotC are concerned that anyone who entering the church will be killed.  Do not attend a funeral at the church, they are being used to kill those who attend, and those who report victims missing are told of the next bogus funeral or located and killed elsewhere.**
 
 **This a developing article and covers an ongoing event.  The SotC recommend reloading before reading.**
 ***
