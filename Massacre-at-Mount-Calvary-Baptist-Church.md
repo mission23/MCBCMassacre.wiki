@@ -26,7 +26,13 @@ The city of Lexington spans every square inch of Fayette county. The location of
 
 The massacre started on Sunday April 2, 2023 when men and women of the CIA, led by Annie Jacobsen, executed an attack based on tactics written by Jacobsen in her book, _"Surprise, Kill, Vanish."_  A review of the book can be found on the CIA's [website](https://www.cia.gov/static/Review-Surprise-Kill-Vanish.pdf), a copy is stored in our repository and can be viewed [here](https://github.com/Mission23/Mission23/blob/master/assets/Review-Surprise-Kill-Vanish.pdf).  Much like _"Able Danger"_ was the blueprint for 9/11.  _"Surprise, Kill, Vanish"_ was the blueprint used by the CIA for Mount Calvary Baptist Church. 
 
+![IMG_0330](https://github.com/Mission23/MCBCMassacre/assets/140252803/348262e4-5f2d-4055-8157-9d12285435e4)
+
+
 According to the Creator, Annie Jacobsen along with "Michael Blackmon" attended morning services and shortly before the end of the morning session, Jacobsen sent a message to a team waiting outside to start the attack.
+
+![IMG_0329](https://github.com/Mission23/MCBCMassacre/assets/140252803/24fa38cf-4768-4b60-8533-b7785c9b1d3f)
+Jacobsen. 
 
 ## Defenseless Victims
 
