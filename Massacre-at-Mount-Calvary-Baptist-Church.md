@@ -20,7 +20,7 @@ The church’s motto is: _Where the distance makes the difference._
 
 The city of Lexington spans every square inch of Fayette county. The location of Mount Calvary Baptist Church almost makes it ideal for such a massacre. Its address implies city, however, if Fayette county were any other county, the church would be in a remote area called Pricetown. (See [Google Maps](https://maps.app.goo.gl/nZgjiHDMm8bGsM2e7?g_st=ic))
 
-![IMG_0065](https://github.com/Mission23/Mission23/assets/140252803/b157497c-8599-4f96-a21e-f31a97de71c6)
+![IMG_0430](https://github.com/Mission23/MCBCMassacre/assets/140252803/92105bb7-0bf3-457f-a14e-076162840973)
 
 ## The First Sunday
 
@@ -34,19 +34,25 @@ According to the Creator, Annie Jacobsen along with "Michael Blackmon" attended 
 ![IMG_0329](https://github.com/Mission23/MCBCMassacre/assets/140252803/24fa38cf-4768-4b60-8533-b7785c9b1d3f)
 Jacobsen. 
 
-## Defenseless Victims
+## Anatomy of the Attack
 
-CIA personnel quietly blocked the two back exits located in the men and women’s rest areas, the door between each rest area and the sanctuary is always closed during services (this may not be evident in the charade videos). Then approximately fifty men and a handful of women gathered in the vestibule (a small gathering room designed to prevent interruption of services by late arrivals) and on the front steps undetected by the congregation. 
+CIA personnel quietly entered the church through the exterior doors in the back of the church and blocked the exits.  The doors between the rest areas and the sanctuary are always closed during services. Then approximately fifty men and a handful of women gathered in the vestibule and on the front steps undetected by the congregation. 
 
 ![Floorplan of Mount Calvary Baptist Church](https://github.com/Mission23/Mission23/blob/master/assets/floorplan.png)
 
-A projection was then displayed on every stained glass window of the sanctuary. The projection made it appear as though dozens of men were standing outside of each window blocking it.
+A projection was then put on every stained glass window of the sanctuary. The projection made it appear as though dozens of men were standing outside of each window and the church was surrounded. 
 
-The already startled congregation then heard a female’s voice, instructing everyone to remain seated and that this was a law enforcement action.  A loud noise caused most of the congregation to jump and turn towards the back of the church towards the vestibule where they then seen the invading force of the CIA. 
+The already startled congregation then heard Annie’s voice, instructing everyone to remain seated and that they were conducting a law enforcement action.  A loud noise then caused most of the congregation to jump to their feet and turn towards the vestibule where they seen the entering personnel. The personnel were dressed in all black.
 
-Many of the congregants attempted to call 911 from their mobile phones and their calls were answered, but not by Lexington-Fayette Urban County Government. The CIA utilized mobile cellular equipment, commonly called a COW (Cell On Wheels), which redirected calls to 911 to call takers’ mobile phones. Callers provided address information, a description of the activity inside and call back numbers and were told emergency services were en-route and hung up on. 
+Many of the congregants felt threatened and were certain it was not law enforcement. Some attempted to call 911 from their mobile phones and their calls were answered, but not by Lexington-Fayette Urban County Government. The CIA utilized mobile cellular equipment, commonly called a COW (Cell On Wheels), which are used when a cell tower has been impaired or is in operation. The moment the COW was powered up, mobile phones connected to the highest powered signal, which were not the typical cell tower but the COW. 
 
-Members of the congregation were pulled to the front of the church, in a two by two manner, and beheaded using chainsaws at the piano and organ’s benches. 
+The COWs were not connected to the available cellular networks that provide coverage the to the church. Micah, who has spent most of his professional career as an Internet Protocol Engineer with companies like textPlus and 373K specializes in Voice over IP and has worked alongside cellular providers like TMobile made an educated guess as to what happened to the calls. “With the phones homed to the COW, any dialed number would be handled by the COWs onboard RF equipment. What would normally route over the back haul connection or the connection to the cellular networks, they could just hand off to equipment in the truck. You can download software from the web and, for me, it would take less than an hour to configure a soft switch to handle calls made to 911. Spending no money on a terminating carrier just playing a recording is simple, and routing those calls to another number once in the switch would take a couple bucks, a high speed Internet connection and about two more minutes of configuration.”  The Creator says, they did just that and sent the calls to mobile phones. 
+
+They Asterisk, the most popular open source soft switch, and Flowroute for terminating calls. “All they needed was a credit card, they didn’t even need to make a phone call to get that setup. Flowroute would have never known what was going on, it’s just calls to a non-emergency number. From Flowroute’s vantage point, no one has called 911. Just a call to a mobile phone number.”
+
+Whither calls to 911 were answered by individuals who were not in a PSAP and were told to pretend as if they were sending help, but otherwise ignore the pleas for it.  Callers provided address information, a description of the activity inside and call back numbers and were told emergency services were en-route and hung up on—-something never done by actual 911 call takers. 
+
+Members of the congregation were pulled, sometimes after being chased around the sanctuary, to the front of the church, in a two by two manner, and beheaded using chainsaws at the piano and organ’s benches. 
 
 The bodies of those slain were placed in the baptismal which had chemicals added to the existing water to chemically cremate them. 
 
