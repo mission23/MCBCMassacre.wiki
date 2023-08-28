@@ -191,10 +191,9 @@ The CIA conducted an effort to eliminate any remaining associates of Mount Calva
 
 Micah has said several times that the church was a "family operation" and believes the CIA used this "Pastoral Anniversary" as a way to validate the charade and it's impersonators.  Micah's mother and sister had been living in Alabama, active members of a very large church.  The church's name is being withheld intentionally.
 
-In February, Micah posted on Facebook that no one should meet with him under any circumstances until they spoke with him by phone and verified his identity. Micah stands by this, the Creator does also agree, no one should meet with Micah until they verify it is him over the phone, video is preferred. 
+In February, Micah posted on Facebook that no one should meet with him under any circumstances until they spoke with him by phone and verified his identity. Micah stands by this, the Creator also does agree, no one should meet with Micah until they verify it is him over the phone by asking questions only personal things that only he would know the answer to, never anything posted online, video calls are highly recommended. 
 
 ![IMG_0357](https://github.com/Mission23/MCBCMassacre/assets/140252803/436a317b-dc4a-4ac3-9ea3-c648d8708114)
-
 
 Micah couldn't help but to notice the pastor at the lectern, that actor bear a strong resemblance to a much heavier Micah,                                       the one most people in central Kentucky would remember.
 
@@ -278,7 +277,7 @@ The Servants of the Creator (SotC) recommend that no one visit the church or chu
 
 When the SotC have taken control of the church, an announcement will be here on this article.  Before the SotC take control of the church, you will have heard this on the evening broadcast news around the world, and there will have been earthquakes from the [ringing of the bell.](https://github.com/Mission23/Mission23/wiki/The-Ringing-Of-The-Bell)
 
-The Creator says that if your loved one was last known to be heading to church service at Mount Calvary Baptist Church or Mount Calvary Missionary Baptist Church and they didn't return, that you should NOT file a missing persons report until this has been reported widely (seen on every evening news broadcast).  He furthers stating that law enforcement agencies, including the FBI, have provided the names of those reporting missing persons to the CIA, and the CIA has _investigated_ the reporter.
+The Creator says that if your loved one was last known to be heading to church service at Mount Calvary Baptist Church or Mount Calvary Missionary Baptist Church and they didn't return, that you should NOT file a missing persons report until this has been reported widely (seen on every evening news broadcast).  He furthers stating that law enforcement agencies, including the FBI, have provided the names of those reporting missing persons to the CIA, and the CIA has murdered the person making the report. 
  
 If any member of Mount Calvary Baptist Church reads this, DO NOT GO TO THE CHURCH. DO NOT CALL THE CHURCH. Everyone, including the Creator, agrees the best thing to do is to deny any relationship with, or knowledge of the church to anyone that asks. Micah says, "If you know the church, you know who's parked where, you know you can see that from afar.  YOU KNOW, he's always there early.  DO NOT GO ONTO CHURCH PROPERTY IF YOU DO NOT SEE HIM PARKED IN HIS SPOT.  Don't accept a new car, don't fall for it (they do read this too), I'll post here when he has given me the DNA test (it's oh so simple--my mom did it long ago!) that I asked of him to prove his identity.  It ain't Felix."
 
