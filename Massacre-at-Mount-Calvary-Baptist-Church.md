@@ -1,6 +1,6 @@
 [Return to the #Mission23 hub](https://github.com/Mission23/) - [#Mission23 Wiki](https://github.com/Mission23/Mission23/wiki/)
 ***
-**WARNING:  The SotC advise you to not call (by phone) or go near the church for any reason until you have heard about the Mount Calvary Baptist Church Memorial Foundation and the SotC taking control of the church building and its surrounding property on the broadcast evening world news, not a moment before. Failure to take heed of this warning may result in your death.**
+**WARNING:  The SotC advise you to not call (by phone) or go near the church for any reason until you have heard about the Mount Calvary Baptist Church Memorial Foundation and the SotC taking control of the church building and its surrounding property on the broadcast evening world news AND read about it here, not a moment before. Failure to take heed of this warning may result in your death.**
 
 There is only one place you can obtain information about the Mount Calvary Baptist Church Memorial Foundation or the Servants of the Creator (SotC) that is [https://GitHub.com/Mission23](https://github.com/Mission23). All of our domain names (ie. SotC.wiki, CIAMassacre.site and CIAKill.site) will automatically redirect to [https://github.com/Mission23](https://github.Com/Mission23) check your address bar and make sure that’s where you are when reading about this. Your should #PrayToVerify everything you hear, read, see or otherwise receive about Mount Calvary Baptist Church. 
 ***
