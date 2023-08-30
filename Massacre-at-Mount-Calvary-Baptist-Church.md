@@ -8,7 +8,9 @@ _“A massacre is the killing of a large number of people, especially those who 
  
 ![IMG_0117](https://github.com/Mission23/Mission23/assets/140252803/5b61181a-de0c-4cf3-be46-9bb34b398e55)
 
-A small church on Todds Road in Lexington, KY is the site of the largest massacre in US history.  It began during morning services the first Sunday in April when everyone inside was killed and continues through the use of reported funerals where mourners are killed upon entry. Anyone who visits the church is killed and persons who merely report their loved ones missing after attending a service there are identified, located and murdered. 
+A small church on Todds Road in remote Lexington, KY is the site of the largest massacre in US history.  It began during morning services the first Sunday in April when everyone attending was killed and continues through the use of Sunday services and funerals where visitors are killed upon entry. 
+
+Additional victims of the massacre come from the apparent coverup, they are the people who report other victims as missing who have been previously killed. They are identified, located and murdered after filing a missing persons report, or in some cases simply mentioning another victim’s name. 
 
 More than 125 men, women and children were killed that Sunday, and over 1,000 lives in total have been killed. 
 
@@ -18,7 +20,7 @@ Mount Calvary Baptist Church is located at 4742 Todds Road in Lexington, KY.  Th
 
 The church’s motto is: _Where the distance makes the difference._
 
-The city of Lexington spans every square inch of Fayette county. The location of Mount Calvary Baptist Church almost makes it ideal for such a massacre. Its address implies city, however, if Fayette county were any other county, the church would be in a remote area called Pricetown. (See [Google Maps](https://maps.app.goo.gl/nZgjiHDMm8bGsM2e7?g_st=ic))
+The city of Lexington spans every square inch of Fayette county. The location of Mount Calvary Baptist Church almost makes it ideal for such a massacre. The church’s address conveys city, however, if Fayette county were any other county, the church would be in a rural suburb called Pricetown. (See [Google Maps](https://maps.app.goo.gl/nZgjiHDMm8bGsM2e7?g_st=ic))
 
 ![IMG_0430](https://github.com/Mission23/MCBCMassacre/assets/140252803/92105bb7-0bf3-457f-a14e-076162840973)
 
