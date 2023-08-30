@@ -38,11 +38,11 @@ Jacobsen.
 
 ## Anatomy of the Attack
 
-CIA personnel quietly entered the church through the exterior doors in the back of the church and blocked the exits.  The doors between the rest areas and the sanctuary are always closed during services. Then approximately fifty men and a handful of women gathered in the vestibule and on the front steps undetected by the congregation. 
+CIA personnel quietly entered the church through the exterior doors in the back of the church and blocked the exits.  The doors between the rest areas and the sanctuary are always closed during services to prevent disruptions. At the same time approximately fifty men and a handful of women gathered in the vestibule and on the front steps of the church undetected by the congregation. 
 
 ![Floorplan of Mount Calvary Baptist Church](https://github.com/Mission23/Mission23/blob/master/assets/floorplan.png)
 
-A projection was then put on every stained glass window of the sanctuary. The projection made it appear as though dozens of men were standing outside of each window and the church was surrounded. 
+A loud announcement started playing and a projection was then played on every window in the sanctuary. Through the stained glass, the projection made it appear as though dozens of men were gathering in a formation outside of each window and the church was surrounded. 
 
 The already startled congregation then heard Annie Jacobsen’s voice, instructing everyone to remain seated and that they were conducting a law enforcement action.  A loud noise then caused most of the congregation to jump to their feet and turn towards the vestibule where they seen the entering personnel. The personnel were dressed in all black.
 
