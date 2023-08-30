@@ -1,8 +1,6 @@
 [Return to the #Mission23 hub](https://github.com/Mission23/) - [#Mission23 Wiki](https://github.com/Mission23/Mission23/wiki/)
 ***
-**WARNING:  Before you call the church, you need to read this entire entry.  Your life depends on it.  The SotC are concerned that anyone who enter the church will be killed.  Do not attend a funeral at the church, they are being used to kill those who attend, and those who report victims missing are told of the next bogus funeral or located and killed elsewhere.**
-
-**This a developing article and covers an ongoing event.  The SotC recommend reloading before reading.**
+**WARNING:  The SotC advise you to not call (by phone) or go near the church for any reason until you have heard about its Mount Calvary Baptist Church Memorial Foundation and the SotC taking control of the property on the broadcast evening world news. Not a moment before. Failure to take heed of this warning may result in your death.**
 ***
 _“A massacre is the killing of a large number of people, especially those who are not involved in any fighting or have no way of defending themselves. A massacre is generally considered to be morally unacceptable, especially when perpetrated by a group of political actors against defenseless victims.”_ - Wikipedia
  
