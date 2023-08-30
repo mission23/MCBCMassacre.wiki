@@ -2,7 +2,7 @@
 ***
 **WARNING:  The SotC advise you to not call (by phone) or go near the church for any reason until you have heard about the Mount Calvary Baptist Church Memorial Foundation and the SotC taking control of the property on the broadcast evening world news. Not a moment before. Failure to take heed of this warning may result in your death.**
 
-There is only one place you can obtain information about the Mount Calvary Baptist Church Memorial Foundation or the Servants of the Creator (SotC) that is GitHub.com/Mission23. All domain names (like SotC.wiki, CIAMassacre.site and CIAKill.site) redirect to GitHub.com/Mission23. Check your address bar and make sure that’s where you are when reading about this. When in doubt #PrayToVerify ANYTHING YOU READ, SEE OR HEAR about Mount Calvary Baptist Church. 
+There is only one place you can obtain information about the Mount Calvary Baptist Church Memorial Foundation or the Servants of the Creator (SotC) that is GitHub.com/Mission23. All of our domain names (ie. SotC.wiki, CIAMassacre.site and CIAKill.site) will automatically redirect to [https://github.com/Mission23](https://github.Com/Mission23), c check your address bar and make sure that’s where you are when reading about this. Your should #PrayToVerify everything you hear, read, see or otherwise receive about Mount Calvary Baptist Church. 
 ***
 _“A massacre is the killing of a large number of people, especially those who are not involved in any fighting or have no way of defending themselves. A massacre is generally considered to be morally unacceptable, especially when perpetrated by a group of political actors against defenseless victims.”_ - Wikipedia
  
