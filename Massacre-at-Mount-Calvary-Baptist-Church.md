@@ -42,11 +42,17 @@ CIA personnel quietly entered the church through the exterior doors in the back 
 
 ![Floorplan of Mount Calvary Baptist Church](https://github.com/Mission23/Mission23/blob/master/assets/floorplan.png)
 
-A loud announcement started playing and a projection was then played on every window in the sanctuary. Through the stained glass, the projection made it appear as though dozens of men were gathering in a formation outside of each window and the church was surrounded. 
+A loud announcement was heard in the sanctuary coming from outside and a projection was then played on every window in the sanctuary. Through the stained glass, the projection made it appear as though dozens of men were gathering in a formation outside of each window and the church was surrounded. 
 
-The already startled congregation then heard Annie Jacobsen’s voice, instructing everyone to remain seated and that they were conducting a law enforcement action.  A loud noise then caused most of the congregation to jump to their feet and turn towards the vestibule where they seen the entering personnel. The personnel were dressed in all black.
+The already startled congregation then heard Annie Jacobsen’s voice, instructing everyone to remain seated and that they were conducting a law enforcement action.  A loud noise then caused most of the congregation to jump to their feet and turn towards the vestibule where they seen the entering personnel dressed in all black uniforms. 
 
-Many of the congregants felt threatened and were certain it was not law enforcement. Some attempted to call 911 from their mobile phones and their calls were answered, but not by Lexington-Fayette Urban County Government. The CIA utilized mobile cellular equipment, commonly called a COW (Cell On Wheels), which are used when a cell tower has been impaired or is in operation. The moment the COW was powered up, mobile phones connected to the highest powered signal, the COW,  which were not the typical cell tower or network, but the pseudo-network provided by the CIA that day. 
+The entering force hurled racial slurs and commands that made the congregation realize that their entrance was not any legal or police action. 
+
+Several in the congregation attempted to call 911 from their mobile phones and their calls were answered, but not by Lexington-Fayette Urban County Government. 
+
+At least one truck full of cellular telephony equipment, called a COW (Cell On Wheels), was parked near the church prior to the assault.
+
+COWs are deployed and used by mobile network operators to quickly restore service in the event of a catastrophic tower failure. Once deployed and powered up, mobile phones in the area will treat it like any other tower they encounter. Quite simply, if the phone “hears” the tower, it will talk to it. The typical tower covers roughly three miles, so when the COW was started mobile phones in the general vicinity treated it like any other tower they would hear along in a typical commute. 
 
 The COWs were not connected to the available cellular networks that provide the coverage to the church. Micah, who has spent most of his professional career as an Internet Protocol Engineer with companies like textPlus and 373K specializes in Voice over IP and has worked alongside cellular providers like TMobile, made an professional guess as to what happened to the calls. “With the phones homed (connected) to the COW, any dialed number would be handled by the COWs onboard radio equipment. What would normally route over the back haul connection or the connection to the cellular networks, they could just hand off to equipment in the truck. You can download software from the web and, for me, it would take less than an hour to configure a soft switch to handle calls made to anything. Spending no money on a terminating carrier just playing a recording is simple, and routing those calls to another number once in the switch would take a couple bucks, a high speed Internet connection and about two more minutes of configuration.”  
 
