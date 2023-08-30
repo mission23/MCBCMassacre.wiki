@@ -48,7 +48,7 @@ The already startled congregation then heard Annie Jacobsen’s voice, instructi
 
 The entering force hurled racial slurs and commands that made the congregation realize that their entrance was not any legal or police action. 
 
-Several in the congregation attempted to call 911 from their mobile phones and their calls were answered, but not by Lexington-Fayette Urban County Government. 
+Several in the congregation attempted to call 911 from their mobile phones and their calls were answered by the individuals on mobile phones, not by Lexington-Fayette Urban County Government or any other public safety answering point (PSAP).
 
 At least one truck full of cellular telephony equipment, called a COW (Cell On Wheels), was parked near the church prior to the assault.
 
@@ -60,11 +60,11 @@ The Creator says, they did just that for 911 and sent the calls to mobile phones
 
 They used Asterisk, the most popular open source soft switch, and Flowroute for terminating (completing) calls. “All they needed was a credit card, they didn’t even need to make a phone call to get that setup. Flowroute would have never known what was going on, it’s just calls to a non-emergency number. From Flowroute’s vantage point, the leg of the call they’re handling, no one has called 911. They wouldn’t seen that. Just a call to a mobile phone number.”
 
-Calls to 911 were answered by individuals who were not in a PSAP (Public Safety Answering Point), some of them were not trained in 911 call handling.  They were told for the operation to pretend as if they were sending help, but otherwise ignore the pleas for it.  
+The call takers were told for the operation to act as true 911 call takers, act as if they were gathering information, say they were sending help, but otherwise ignore the pleas for it.  
 
-911 callers provided address information, a description of the activity inside the church and call back numbers. They were told emergency services were en-route and hung up on—-something never done by actual 911 call takers. 
+911 callers from within the sanctuary provided address information, a description of the activity inside the church and call back numbers. They were told emergency services were en-route and hung up on—-something never done by actual 911 call takers. 
 
-Members of the congregation were pulled, sometimes after being chased around the sanctuary, to the front of the church, in a two by two manner, and beheaded using chainsaws at the piano and organ’s benches. 
+Members of the congregation, in a two by two manner, were taken to the front of the church and beheaded using chainsaws at the piano and organ’s benches. 
 
 The bodies of those slain were placed in the baptismal which is at the front of the church. The baptismal’s water had a formulation added to it which made it chemically cremate the bodies. 
 
@@ -104,7 +104,7 @@ The church was partially rehabbed and videos were produced to portray a sense of
 
 [[https://github.com/Mission23/Mission23/blob/master/assets/mcbc_front.jpg|alt=MCBC]]
 
-This screen capture obtained from the Mount Calvary Missionary Baptist Church Facebook page (see warning below) clearly shows the interior of Mount Calvary Baptist Church and the impersonated Rev. Dr. Felix G. Williams, III wearing no pastoral robe and tennis shoes during a Sunday morning worship session. 
+This screen capture obtained from the Mount Calvary Missionary Baptist Church Facebook page (see warning below) clearly shows the interior of Mount Calvary Baptist Church and the impersonated Rev. Dr. Felix G. Williams, III wearing no pastoral robe and tennis shoes during a Sunday morning worship session. Micah says, “I spent so much of my youth in this sanctuary, I know that’s my church. The two-way mirrored glass above the lectern tells me it’s my church. That is actually a window in Felix’s office that lets him see if he needs to hurry up or if he has more time to counsel anyone in his office on Sunday mornings.”
 
 ![IMG_0116](https://github.com/Mission23/Mission23/assets/140252803/be070c92-e082-4714-8148-7c9bbaa50656)
 
