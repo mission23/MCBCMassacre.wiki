@@ -17,7 +17,7 @@ Always check your Internet browsers address bar!  When getting information from 
 
 ![IMG_0583](https://github.com/Mission23/MCBCMassacre/assets/140252803/242f2dce-3279-45d6-a38c-5f7f86d16355)
 
-There is only one place you can obtain information about the Mount Calvary Baptist Church Memorial Foundation or the Servants of the Creator (SotC) that is [https://GitHub.com/Mission23](https://github.com/Mission23). All of our domain names (ie. SotC.wiki, CIAMassacre.site and CIAKill.site) will automatically redirect to [https://github.com/Mission23](https://github.Com/Mission23) check your address bar (see image above,  iOS/iPhone shown) and make sure that’s where you are when reading about Mount Calvary Baptist Church, failure to do so can result in you consuming bad information. 
+There is only one place you can obtain information about the Mount Calvary Baptist Church Memorial Foundation or the Servants of the Creator (SotC) that is [https://GitHub.com/Mission23](https://github.com/Mission23). All of our domain names (ie. SotC.wiki, CIAMassacre.site and CIAKill.site) will automatically redirect to [https://github.com/Mission23](https://github.Com/Mission23) (make sure it begins with “https://github.com/mission23/“) be check your address bar (see image above,  iOS/iPhone shown) and make sure that’s where you are when reading about Mount Calvary Baptist Church, failure to do so can result in you consuming bad information. 
 
 ## Always Pray
 On a personal note, we’ve never seen Him this angry. That’s over 6 billion years of service. He wants you to pray, and if you don’t pray, think really hard about any site you visit or information you consume about Mount Calvary Baptist Church. 
