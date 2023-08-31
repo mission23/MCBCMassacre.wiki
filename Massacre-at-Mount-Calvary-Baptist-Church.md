@@ -24,13 +24,21 @@ On a personal note, we’ve never seen Him this angry. That’s over 6 billion y
 
 We use the hashtag [#PrayToVerify](https://github.com/Mission23/Mission23/wiki/%23PrayToVerify) a lot, that’s because some things are very hard to believe. But no one can make you feel any kind of way, He can and will when you ask Him to. 
 
-Scenario: You’re reading something about Mount Calvary on another site. 
+You are: 
+     - Reading about a church that is located on Todds Road in Lexington, KY; or 
+      - Reading anything about a church with “Mount Calvary” in its name in Lexington, KY; or 
+      - you are going to a wedding and funeral somewhere on Todds Road. 
 
-Prayer example: “Heavenly Father, is this true what I’m reading”
+You pray: 
+      - “Heavenly Father, will you help and guide me.” 
 
-How you MIGHT feel: You have the overwhelming desire to search GitHub.Com for “Mount Calvary” and you’ve never been on that site and the front page says it’s all about software development and stuff. 
+How you may feel: 
+     - You suddenly hate everything about the website you’re on and you have the overwhelming desire to go to GitHub.Com then search for “Mount Calvary” EVEN THOUGH you’ve never been on that site and the front page says it’s about everything except churches. 
+     - Same as above. 
+     - You suddenly feel like, “I need to mow the yard and I really don’t wanna see them like that.”
 
-What should you do: Don’t fight the feeling. 
+What should you do: **Don’t fight the feeling.** Do exactly what you feel. No one on Earth can make you feel anything. No one.
+     - Micah and TomTom both say, “We got laundry to do. Why are none of you doing it??? A lot of truly dirty laundry. Just sitting there. We tell folks, maybe even try to guilt them with a tear. ITS STILL SITTING THERE. Why?”
 ***
  
 ![IMG_0117](https://github.com/Mission23/Mission23/assets/140252803/5b61181a-de0c-4cf3-be46-9bb34b398e55)
