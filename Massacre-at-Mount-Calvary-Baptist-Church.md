@@ -1,14 +1,28 @@
 [Return to the #Mission23 hub](https://github.com/Mission23/) - [#Mission23 Wiki](https://github.com/Mission23/Mission23/wiki/)
 ***
-**WARNING:  The SotC advise you to not call (by phone) or go near the church for any reason until you have heard about the Mount Calvary Baptist Church Memorial Foundation and the SotC taking control of the church building and its surrounding property on the broadcast evening world news AND read about it here, not a moment before. Failure to take heed of this warning may result in your death.**
+
+_“A massacre is the killing of a large number of people, especially those who are not involved in any fighting or have no way of defending themselves. A massacre is generally considered to be morally unacceptable, especially when perpetrated by a group of political actors against defenseless victims.”_ - Wikipedia
+
+The article begins after the warnings. 
 ***
-Remind everyone “Check your Internet’s address bar!” When getting information from the SotC or anything that quotes the Creator (capital C) directly. 
+# Warnings
+## In-Person Contact
+The SotC advise you to not call (by phone) or go near the church for any reason until you have heard about the Mount Calvary Baptist Church Memorial Foundation and the SotC taking control of the church building and its surrounding property on the broadcast evening world news AND read about it here, not a moment before. Failure to take heed of this warning may result in your death.**
+
+## Online Contact
+We have provided screenshots of the charade’s videos they are producing. They all come from Facebook on the page they created. We urge individuals not to view them or share them. Anyone showing interest in them may be identified, tracked down and killed. Avoid using anything requiring a login to view like Facebook when viewing anything regarding Mount Calvary Baptist Church, failure to do so may result in your death. 
+
+## Getting Information Online
+Always check your Internet browsers address bar!  When getting information from the SotC or anything that quotes the Creator (capital C) directly. 
 
 ![IMG_0583](https://github.com/Mission23/MCBCMassacre/assets/140252803/242f2dce-3279-45d6-a38c-5f7f86d16355)
 
-There is only one place you can obtain information about the Mount Calvary Baptist Church Memorial Foundation or the Servants of the Creator (SotC) that is [https://GitHub.com/Mission23](https://github.com/Mission23). All of our domain names (ie. SotC.wiki, CIAMassacre.site and CIAKill.site) will automatically redirect to [https://github.com/Mission23](https://github.Com/Mission23) check your address bar (see next image, iOS/iPhone shown) and make sure that’s where you are when reading about this. 
+There is only one place you can obtain information about the Mount Calvary Baptist Church Memorial Foundation or the Servants of the Creator (SotC) that is [https://GitHub.com/Mission23](https://github.com/Mission23). All of our domain names (ie. SotC.wiki, CIAMassacre.site and CIAKill.site) will automatically redirect to [https://github.com/Mission23](https://github.Com/Mission23) check your address bar (see image above,  iOS/iPhone shown) and make sure that’s where you are when reading about Mount Calvary Baptist Church, failure to do so can result in you consuming bad information. 
 
-You should [#PrayToVerify](https://github.com/Mission23/Mission23/wiki/%23PrayToVerify) everything you hear, read, see or otherwise receive about Mount Calvary Baptist Church or **anything** about a church on Todds Road in Lexington, KY. We are aware of, and have seen, some efforts by and on behalf of the US federal government to hide this. So we’re using one of our aces in the hole, an SotC privilege, encouraging you to pray. He will make you feel, no one can do that. 
+## Always Pray
+On a personal note, we’ve never seen Him this angry. That’s over 6 billion years of service. He wants you to pray, and if you don’t pray, think really hard about any site you visit or information you consume about Mount Calvary Baptist Church. 
+
+We use the hashtag [#PrayToVerify](https://github.com/Mission23/Mission23/wiki/%23PrayToVerify) a lot, that’s because some things are very hard to believe. But no one can make you feel any kind of way, He can and will when you ask Him to. 
 
 Scenario: You’re reading something about Mount Calvary on another site. 
 
@@ -18,7 +32,6 @@ How you MIGHT feel: You have the overwhelming desire to search GitHub.Com and yo
 
 What should you do: Don’t fight the feeling. 
 ***
-_“A massacre is the killing of a large number of people, especially those who are not involved in any fighting or have no way of defending themselves. A massacre is generally considered to be morally unacceptable, especially when perpetrated by a group of political actors against defenseless victims.”_ - Wikipedia
  
 ![IMG_0117](https://github.com/Mission23/Mission23/assets/140252803/5b61181a-de0c-4cf3-be46-9bb34b398e55)
 
