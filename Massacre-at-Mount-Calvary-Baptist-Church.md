@@ -7,7 +7,7 @@ The article begins after the warnings.
 ***
 # Warnings
 ## In-Person Contact
-The SotC advise you to not call (by phone) or go near the church for any reason until you have heard about the Mount Calvary Baptist Church Memorial Foundation and the SotC taking control of the church building and its surrounding property on the broadcast evening world news AND read about it here, not a moment before. Failure to take heed of this warning may result in your death.**
+The SotC advise you to not call (by phone) or go near the church for any reason until you have heard about the Mount Calvary Baptist Church Memorial Foundation and the SotC taking control of the church building and its surrounding property on the broadcast evening world news AND read about it here, not a moment before. Failure to take heed of this warning may result in your death.
 
 ## Online Contact
 We have provided screenshots of the charade’s videos they are producing. They all come from Facebook on the page they created. We urge individuals not to view them or share them. Anyone showing interest in them may be identified, tracked down and killed. Avoid using anything requiring a login to view like Facebook when viewing anything regarding Mount Calvary Baptist Church, failure to do so may result in your death. 
@@ -28,7 +28,7 @@ Scenario: You’re reading something about Mount Calvary on another site.
 
 Prayer example: “Heavenly Father, is this true what I’m reading”
 
-How you MIGHT feel: You have the overwhelming desire to search GitHub.Com and you’ve never been on that site. 
+How you MIGHT feel: You have the overwhelming desire to search GitHub.Com for “Mount Calvary” and you’ve never been on that site and the front page says it’s all about software development and stuff. 
 
 What should you do: Don’t fight the feeling. 
 ***
