@@ -81,7 +81,7 @@ A loud announcement was heard in the sanctuary coming from outside and a project
 
 The already startled congregation then heard Annie Jacobsen’s voice, instructing everyone to remain seated and that they were conducting a law enforcement action.  A loud noise then caused most of the congregation to jump to their feet and turn towards the vestibule where they seen the entering personnel dressed in all black uniforms. 
 
-The entering force hurled racial slurs and commands that made the congregation realize that their entrance was not any legal or police action. 
+The entering force hurled racial slurs and commands that made the congregation realize that their entrance was not any legal or police action. Although Micah has learned that some of the individuals that entered the church that Sunday were actual law enforcement, some from Riverdale Police Department in Georgia. (Listen to [#theconfessionpartone](https://m.soundcloud.com/SotCMission23) on SoundCloud—Warning: Language.)
 
 Several in the congregation attempted to call 911 from their mobile phones and their calls were answered by the individuals on mobile phones, not by Lexington-Fayette Urban County Government or any other public safety answering point (PSAP).
 
