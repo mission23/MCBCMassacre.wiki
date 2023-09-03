@@ -143,7 +143,7 @@ The church was partially rehabbed and videos were produced to portray a sense of
 
 [[https://github.com/Mission23/Mission23/blob/master/assets/mcbc_front.jpg|alt=MCBC]]
 
-This screen capture obtained from the Mount Calvary Missionary Baptist Church Facebook page (see warning below) clearly shows the interior of Mount Calvary Baptist Church and the impersonated Rev. Dr. Felix G. Williams, III wearing no pastoral robe and tennis shoes during a Sunday morning worship session. Micah says, “I spent so much of my youth in this sanctuary, I know that’s my church. The two-way mirrored glass above the lectern tells me it’s my church. That is actually a window in Felix’s office that lets him see if he needs to hurry up or if he has more time to counsel anyone in his office on Sunday mornings.”
+This screen capture obtained from the Mount Calvary Missionary Baptist Church Facebook page (see warnings above) clearly shows the interior of Mount Calvary Baptist Church and the impersonated Rev. Dr. Felix G. Williams, III wearing no pastoral robe and tennis shoes during a Sunday morning worship session. Micah says, “I spent so much of my youth in this sanctuary, I know that’s my church. The two-way mirrored glass above the lectern tells me it’s my church. That is actually a window in Felix’s office that lets him see if he needs to hurry up or if he has more time to counsel anyone in his office on Sunday mornings.”
 
 ![IMG_0116](https://github.com/Mission23/Mission23/assets/140252803/be070c92-e082-4714-8148-7c9bbaa50656)
 
