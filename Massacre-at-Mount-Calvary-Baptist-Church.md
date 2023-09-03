@@ -15,7 +15,7 @@ We have provided screenshots of the charade’s videos they are producing. They 
 ## Getting Information Online
 Always check your Internet browsers address bar!  When getting information from the SotC or anything that quotes the Creator (capital C) directly. 
 
-![IMG_0583](https://github.com/Mission23/MCBCMassacre/assets/140252803/242f2dce-3279-45d6-a38c-5f7f86d16355)
+![IMG_0691](https://github.com/Mission23/MCBCMassacre/assets/140252803/b9f4d7b9-04b8-452e-8d7e-d71a6db8fce6)
 
 There is only one place you can obtain information about the Mount Calvary Baptist Church Memorial Foundation or the Servants of the Creator (SotC) that is [https://GitHub.com/Mission23](https://github.com/Mission23). All of our domain names (ie. SotC.wiki, CIAMassacre.site and CIAKill.site) will automatically redirect to [https://github.com/Mission23](https://github.Com/Mission23) (make sure it begins with “https://github.com/mission23/“) be check your address bar (see image above,  iOS/iPhone shown) and make sure that’s where you are when reading about Mount Calvary Baptist Church, failure to do so can result in you consuming bad information. 
 
