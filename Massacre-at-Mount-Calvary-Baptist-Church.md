@@ -121,7 +121,7 @@ Finally, a strip search tailor-made for him. No body cavity search performed, ju
 
 After booking Micah walked with another CIA employee posing as an inmate unescorted through the entire length of a long service corridor to an housing unit at the far end. Once there, he was shown to an already overcrowded two-man cell, told to sleep on the floor, between the toilet and the bottom bunk. His body was partially exposed but head and torso under the lower bunk. 
 
-Micah spent the night in a cell, with constant visitors, with gnats and similar sized flying and crawling insects, chemicals smells he couldn’t identify the source of, and possibly gases. The Creator confirmed for Micah, the arrest was just an elaborate series of hits. Micah says, they had an art installation under the bed, but could never really understand what it was depicting. 
+Micah spent the night in a cell, with constant visitors, with gnats and similar sized flying and crawling insects, a chemical smell he couldn’t identify or find the source of. The Creator confirmed for Micah, the arrest was just an elaborate series of hits. Micah says, they had an art installation under the bed, but could never really understand what it was depicting. 
 
 Shortly before noon, Micah estimates, he was rushed out of Clayton County, encountering not a single true inmate through the entire process and handed over to a waiting DeKalb County Sheriff’s Deputy. After being placed in his SUV, Micah started the long ride to DeKalb County Detention Center. 
 
