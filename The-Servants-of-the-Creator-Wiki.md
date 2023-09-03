@@ -1,0 +1,1 @@
+To view the Servants of the Creator wiki, [click here.](https://GitHub.Com/Mission23/Mission23/wiki)
