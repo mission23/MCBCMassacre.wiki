@@ -113,6 +113,8 @@ The moniker was applied to the operation after the fact because the congregants 
 
 Micah, whose government name is Kelvin Williams, was arrested for shoplifting in Riverdale, GA after shopping at the Texaco in the early morning hours of April 2nd, 2023. He was stopped while walking home. Charges for shoplifting were never filed. 
 
+Micah says, “I am the righteous hand of God, and the devil you overlooked.” Meaning he simply does what he’s told to do by the Creator. Micah does not ever want anyone to think he is God, the Creator, or wants worship. “This works best when people don’t see me coming,” he says. 
+
 He was booked into Clayton County jail, in a scene that he calls, “unique.” There were practically no other detainees to be seen in booking for a county that is rather large, has a huge police presence, and holds the world’s busiest airport, Hartsfield-Jackson Atlanta International Airport (ATL).
 
 During booking, described by Micah as a well choreographed event, he encountered the CIA’s typical harassment jokes, torment through artwork of murdered friends and family and comments, a TomTom lookalike. He received a “TB skin test” unlike any he’d ever had before that caused a small bleed. The material that escaped was so weird he tried to keep it with his property on a gauze pad sealed in a tied rubber glove for review outside of the jail. The jail refused to let him place it in an about to be sealed property bag, which wouldn’t be opened again except by him upon release.
