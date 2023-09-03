@@ -93,7 +93,9 @@ The COWs were not connected to the available cellular networks that provide the 
 
 The Creator says, they did just that for 911 and sent the calls to mobile phones. All other calls just failed with no recording. All SMS and Internet traffic was dropped or blocked. 
 
-They used Asterisk, the most popular open source soft switch, and Flowroute for terminating (completing) calls. “All they needed was a credit card, they didn’t even need to make a phone call to get that setup. Flowroute would have never known what was going on, it’s just calls to a non-emergency number. From Flowroute’s vantage point, the leg of the call they’re handling, no one has called 911. They wouldn’t seen that. Just a call to a mobile phone number.”
+The Creator tells Micah that they used [Asterisk](https://asterisk.org), the most popular open source soft switch, and [Flowroute](https://flowroute.com) for terminating (completing) calls. Micah says, “All they needed was a credit card, they didn’t even need to make a phone call to get that setup. Flowroute would have never known what was going on, it’s just calls to a non-emergency number. From Flowroute’s vantage point, the leg of the call they’re handling, no one has called 911. They wouldn’t seen that. Just a call to a mobile phone number.”
+
+The Creator has shown Micah the actual vehicle that served as the COW, parked on the very property where he lives at Legacy at Riverdale. 
 
 The call takers were told for the operation to act as true 911 call takers, act as if they were gathering information, say they were sending help, but otherwise ignore the pleas for it.  
 
