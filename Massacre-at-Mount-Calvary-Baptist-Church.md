@@ -121,7 +121,7 @@ He was booked into Clayton County jail, in a scene that he calls, “unique.” 
 
 During booking, described by Micah as a well choreographed event, he encountered the CIA’s typical harassment jokes, torment through artwork of murdered friends and family and comments, a TomTom lookalike. He received a “TB skin test” unlike any he’d ever had before that caused a small bleed. The material that escaped was so weird he tried to keep it with his property on a gauze pad sealed in a tied rubber glove for review outside of the jail. The jail refused to let him place it in an about to be sealed property bag, which wouldn’t be opened again except by him upon release.
 
-Finally, a strip search tailor-made for him. No body cavity search performed, just a front and center visual inspection by at least three CIA employees, one posing as a guard, the other two inmate trustees. 
+Finally, a strip search tailor-made for him. No body cavity search performed, just a front and center visual inspection by at least three CIA employees, one posing as a guard, the other two posing as inmate trustees. 
 
 After booking Micah walked with another CIA employee posing as an inmate unescorted through the entire length of a long service corridor to an housing unit at the far end. Once there, he was shown to an already overcrowded two-man cell, told to sleep on the floor, between the toilet and the bottom bunk. His body was partially exposed but head and torso under the lower bunk. 
 
