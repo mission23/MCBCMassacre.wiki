@@ -21,7 +21,7 @@ There is only one place you can obtain information about the Mount Calvary Bapti
 
 Make sure that’s the site where you are when reading about Mount Calvary Baptist Church, failure to do so can result in you consuming bad information. 
 
-## Always Pray
+## Always Pray to Verify 
 On a personal note, we’ve never seen Him this angry. That’s over 6 billion years of service. He wants you to pray, and if you don’t pray, think really hard about any site you visit or information you consume about Mount Calvary Baptist Church. 
 
 We use the hashtag [#PrayToVerify](https://github.com/Mission23/Mission23/wiki/%23PrayToVerify) a lot, that’s because some things are very hard to believe. But no one can make you feel any kind of way, He can and will when you ask Him to. 
