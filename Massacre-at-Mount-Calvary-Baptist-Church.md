@@ -189,6 +189,16 @@ The FBI uses their “top law enforcement agency in the land” to obtain, discl
 
 According to the Creator, the President is aware of the ongoing massacre and is thinking of his political career instead of his citizens. He’s briefed daily by the CIA on the matter. He’s aware the FBI and NSA have devoted personnel to covering up the entire matter. President Biden has authorized the use of military force in the US against Micah and surrounding US citizens. 
 
+## Corporate Actors
+
+Gilead Sciences started the larger tragedy in response to a viral load test result which showed no HIV in a patient, Kenneth Mabry, which was known to be HIV positive and had years of documented viral load tests results. 
+
+The Creator says, “Gilead Sciences CEO and CFO both personally knew of the plans to attack Mount Calvary Baptist Church and did not object to them.”
+
+Gilead Sciences may not have known about the long term plans for Mount Calvary, but according to the Creator, “they are invoiced by a company which they know is none other than the CIA for each person killed at the church—even if no name is provided as in the case for children and those not carrying identification, and are current with their payments.”
+
+Gilead Sciences has not disclosed the massacre, the larger tragedy, the competitive threat or market risk to their shareholders or any regulatory body. 
+
 ## The Charade Continues 
 
 The CIA has learned, from eavesdropping and in-person surveillance of his apartment that their charade is very easy to recognize by anyone who’s ever attended church regularly. In an effort to improve it, they have had their actors studying footage of Mount Calvary Baptist Church.
