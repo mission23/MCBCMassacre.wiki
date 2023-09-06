@@ -381,5 +381,25 @@ Everything below is incoming and will become part of this entry or related entri
 * Stuart would have never called the event the "Jessamine County Fair" as Kick Bootie was only in town every year for the "Jamboree," a lifelong resident of Jessamine County, we only know it as the "Jessamine Jamboree" or "Jamboree."  If they were to change the name a thousand times, true folks from Jessamine County only call it the "Jessamine Jamboree."
 * The photo is not of the Jessamine Jamboree either, in fact the photo came from nowhere in Jessamine County.  The Jamboree was held in the parking lot of K-Mart, then Kroger.  We've never had a Food Depot in Jessamine County.
 ![IMG_0214](https://github.com/Mission23/Mission23/assets/140252803/5427688c-0436-42b5-93ba-56d2e1907c0e)
+* Danny is not Micah, although recently he’s adopted the current Micah look and persona. 
+* The Creator says that “‘Danny’ has the Kelvin Eugene Williams, Georgia driver’s license and has done numerous things with it to get Micah arrested. ‘Danny’ is CIA.”
+* ‘Danny’ tells others he’s a roommate, he’s been told to leave numerous times. 
+* ‘Danny’ told Micah he did not move in, and lived at least one other apartment at Legacy with “Chivy.” “Chivy” is a name that Annie Jacobsen uses around Legacy and when she met with Micah as a buddy/friend of “Antonio Banks.”
+* “Danny” uses several different tactics to handle Micah daily, including:
+     - Manipulating Micah’s subconscious;
+     - Using Micah’s subconscious to cause physical changes to Micah’s body;
+     - Using Micah’s subconscious to cause emotional damage to Micah;
+     - Using Micah’s subconscious to obtain information from Micah, even while sleeping;
+     - Controlling/limiting Micah’s interactions with others;
+     - Controlling the flow of money to Micah, as his only source of money, his lodging fees—-currently over $300 owed but will not stop showing up or breaking in;
+     - Controlling the flow of foods and other consumables, including illicit drugs;
+     - Illegally spying or tapping his technical resources (locking phones, infecting phones and computers);
+     - Stealing items and swapping devices;
+     - Studying and mimicking Micah;
+     - Physical harm including murder. 
+
+![IMG_0731](https://github.com/Mission23/MCBCMassacre/assets/140252803/f1136f67-f36c-4406-bab9-41b852f37d3a)
+![IMG_0729](https://github.com/Mission23/MCBCMassacre/assets/140252803/3352ff68-a4f9-4cfb-b54a-5ebb1b5a3958)
+
 ***
 [Return to the #Mission23 hub](https://github.com/Mission23/) - [#Mission23 Wiki](https://github.com/Mission23/Mission23/wiki/)
