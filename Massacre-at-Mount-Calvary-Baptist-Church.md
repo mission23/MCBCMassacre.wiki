@@ -394,12 +394,17 @@ Everything below is incoming and will become part of this entry or related entri
      - Controlling the flow of money to Micah, as his only source of money, his lodging fees—-currently over $300 owed but will not stop showing up or breaking in;
      - Controlling the flow of foods and other consumables, including illicit drugs;
      - Illegally spying or tapping his technical resources (locking phones, infecting phones and computers);
+     - Creates, installs or delivers macabre artwork or threats against other CIA victims known to Micah;
+     - Delivers personal effects of little or no value to Micah’s residence;
      - Stealing items and swapping devices;
      - Studying and mimicking Micah;
      - Physical harm including murder. 
 
 ![IMG_0731](https://github.com/Mission23/MCBCMassacre/assets/140252803/f1136f67-f36c-4406-bab9-41b852f37d3a)
 ![IMG_0729](https://github.com/Mission23/MCBCMassacre/assets/140252803/3352ff68-a4f9-4cfb-b54a-5ebb1b5a3958)
+![IMG_0734](https://github.com/Mission23/MCBCMassacre/assets/140252803/576decaa-1a6c-4523-ab72-2372a6ca3fc8)
+![IMG_0231](https://github.com/Mission23/MCBCMassacre/assets/140252803/ad6e07cd-5600-4087-bc98-a18122f77a59)
+![IMG_0226](https://github.com/Mission23/MCBCMassacre/assets/140252803/d435ed71-651c-4302-aaa1-584699977eef)
 
 ***
 [Return to the #Mission23 hub](https://github.com/Mission23/) - [#Mission23 Wiki](https://github.com/Mission23/Mission23/wiki/)
