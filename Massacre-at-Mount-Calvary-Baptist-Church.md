@@ -406,6 +406,7 @@ Everything below is incoming and will become part of this entry or related entri
      - Illegally spying or tapping his technical resources (locking phones, infecting phones and computers);
      - Creates, installs or delivers macabre artwork or threats against other CIA victims known to Micah;
      - Delivers personal effects of little or no value to Micah’s residence;
+     - He does cook. Micah never eats it, because what won’t kill a human, is human. f92c5c3
      - Stealing items and swapping devices;
      - Studying and mimicking Micah;
      - Physical harm including murder. 
@@ -415,6 +416,7 @@ Everything below is incoming and will become part of this entry or related entri
 ![IMG_0734](https://github.com/Mission23/MCBCMassacre/assets/140252803/576decaa-1a6c-4523-ab72-2372a6ca3fc8)
 ![IMG_0231](https://github.com/Mission23/MCBCMassacre/assets/140252803/ad6e07cd-5600-4087-bc98-a18122f77a59)
 ![IMG_0226](https://github.com/Mission23/MCBCMassacre/assets/140252803/d435ed71-651c-4302-aaa1-584699977eef)
+![IMG_0740](https://github.com/Mission23/MCBCMassacre/assets/140252803/1ca7e0a0-0ddf-4186-b078-10bc71397a52)
 
 ***
 [Return to the #Mission23 hub](https://github.com/Mission23/) - [#Mission23 Wiki](https://github.com/Mission23/Mission23/wiki/)
