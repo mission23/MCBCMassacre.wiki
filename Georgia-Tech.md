@@ -42,6 +42,8 @@ This is Revenge of the Nerds. Micah could use some help proving some things.
      - There are numerous toxins being introduced. 
      - There may be some radioactive materials around too. 
      - Monitor the square and behind Centergy. 
+* Geological Nerds
+    - Watch those seismographs. Starting now!
 
 ## Things Micah Sees
 ![IMG_0830](https://github.com/Mission23/MCBCMassacre/assets/140252803/621cbae7-aedc-4245-adda-81c34e229fcd)
@@ -49,7 +51,10 @@ When did my old office building get police stationed in the lobby?!?! His hand i
 
 Ask the FBI about shooting me. 
 
-The dangers to this campus are all the new people invading it trying to kill me. 
+The dangers to this campus are all the new people invading it trying to kill me. Like these guys down where I smoke!!! Just 100 feet from you. 
+
+![IMG_0831](https://github.com/Mission23/MCBCMassacre/assets/140252803/462f9ab9-f6e0-4d9e-aa6b-846772aeabe1)
+
 
 ## Thanks!
 If I want to take your photo, it’s really to prevent them from making you disappear. The Creator makes me do this. 
