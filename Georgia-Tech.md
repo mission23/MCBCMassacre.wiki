@@ -26,8 +26,9 @@ You have been invaded by the CIA and the U.S. Federal Government. Their behavior
 * Do not post anything on Facebook or Twitter about this situation. Use Wire. 
 
 ### For the IP Guys
-* Turn off AAA now and lose every fucking access log, etc for the past week. The Creator said, “Accidents happen you know?” 
-* You are being augmented and protected by Above The Clouds Security. Just act as normal. 
+* Refer all requests for information to this page and section. Period. Per the Creator. 
+* To the Federal Government: “Fuck you. Strong reply to follow.” - Your Creator, the Creator. 
+* To the CIA: He has elected to just ignore you. See above. 
 
 ### GATech Police
 * Anonymize any missing persons reports. Now!!!
@@ -56,7 +57,12 @@ This is Revenge of the Nerds. Micah could use some help proving some things.
      - Look for people who grab their cell phones (I’d pay to know what they are doing, I get shot and poisoned all the time and all I see is someone grabbing a phone). 
      - Lasers. Don’t think these are your professors lasers!!! 
      - Drops. They always drop stuff around me. Watch it. 
-      - “shot callers” these guys call the more orchestrated hits. They are not always easy to see. 
+      - “shot callers” these guys call the more orchestrated hits. They are not always easy to see.
+* Well Connected Inter-Collegiate Nerds
+     - Below is a picture of my Katrina Renee Duvall. She went to Auburn and Tuskegee. Maybe you all can find some of her friends and see what they think of the second pic. 
+![IMG_0054](https://github.com/Mission23/MCBCMassacre/assets/140252803/c7e195fa-2995-45c3-ab0b-5dc64d6d33d8)
+This pic is from the Pastoral Anniversary 
+![IMG_0251](https://github.com/Mission23/MCBCMassacre/assets/140252803/aa970bdf-d481-474b-b2ae-020d91c6ada5)
 
 Again. I’m sorry for coming here. I think the boss is about to do something to liven up the place. 
 
