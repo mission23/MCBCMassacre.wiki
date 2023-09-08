@@ -13,6 +13,7 @@ You have been invaded by the CIA and the U.S. Federal Government. Their behavior
 * DO NOT TAKE ANY GIGS that require you to “see someone, say something.” They are a mind control effort by the CIA and the pay is deadly. 
 * We’ve done this before, only the bad actors hate it. 
 * Tell everybody what you see. 
+    - Take photos of any new companies you see on campus. Take them discreetly. We will provide a place to upload them later. 
 * Read and share [this](https://github.com/Mission23/MCBCMassacre/wiki/Massacre-at-Mount-Calvary-Baptist-Church). That’s what all of this is about. 
 * DO NOT REPORT ANYONE MISSING UNTIL YOUVE TOLD EVERYONE YOU WILL BE DOING THAT! (See article above!)
 * If you hear booms, stay calm, He’s got this. 
