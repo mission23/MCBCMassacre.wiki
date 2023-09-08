@@ -1,5 +1,8 @@
 This is a special interest page for Georgia Tech. It is so that we can provide you with any information we think you need to know. 
 
+# Quake Warning
+This is ever of its kind that is gonna happen. There will be no damage. Let the world know!
+
 ## Armageddon 
 “I never thought I would bring it to Georgia Tech. I was just trying to warn students they were in danger by taking a gig that seemed harmless enough,” said Micah. 
 
