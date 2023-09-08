@@ -13,8 +13,16 @@ You have been invaded by the CIA and the U.S. Federal Government. Their behavior
 * We’ve done this before, only the bad actors hate it. 
 * Tell everybody what you see. 
 * Read and share [this](https://github.com/Mission23/MCBCMassacre/wiki/Massacre-at-Mount-Calvary-Baptist-Church). That’s what all of this is about. 
+* DO NOT REPORT ANYONE MISSING UNTIL YOUVE TOLD EVERYONE YOU WILL BE DOING THAT! (See article above!)
 * If you hear booms, stay calm, He’s got this. 
 * If you see the military on the ground or in the sky, don’t worry. 
 * If you see non-Tech fake students, ignore them. Seriously, ignore them. Don’t talk to the CIA spooks!
 
+### For the IP Guys
+* Turn off AAA now and lose every fucking access log, etc for the past week. The Creator said, “Accidents happen you know?” 
+* You are being augmented and protected by Above The Clouds Security. Just act as normal. 
+
+### GATech Police
+* Anonymize any missing persons reports. Now!!!
+* He is watching you. He knows which ones of you are double dipping with the CIA. Those of you who are should call in sick!
 
