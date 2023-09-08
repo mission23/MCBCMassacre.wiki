@@ -44,6 +44,8 @@ This is Revenge of the Nerds. Micah could use some help proving some things.
      - Monitor the square and behind Centergy. 
 * Geological Nerds
     - Watch those seismographs. Starting now!
+* Anyone
+     - Grab a copy of every profile pic on Facebook user kelvinewilliams. That isn’t mine anymore. All of my friends were killed. They’ve hired lookalikes to kill me today. You’ll see them everywhere. 
 
 ## Things Micah Sees
 ![IMG_0830](https://github.com/Mission23/MCBCMassacre/assets/140252803/621cbae7-aedc-4245-adda-81c34e229fcd)
