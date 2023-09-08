@@ -135,9 +135,9 @@ While the Deputy appeared to verify the warrant, Micah began enduring a sustaine
 
 ![IMG_0228](https://github.com/Mission23/Mission23/assets/140252803/bc3e2ba6-6187-433f-9496-3ff58153cdfe)
 
-After arriving at the DeKalb County Detention Center, Micah asked the Deputy if he could use his mobile phone while still seated in the car.  He sent out a tweet and contacted one of his "program managers" who had assisted him while homeless with obtaining his apartment at Legacy, to let her know that he was arrested and his dog was locked in his apartment.
+After arriving at the DeKalb County Detention Center, Micah asked the Deputy if he could use his mobile phone while still seated in the car.  He sent out a tweet and contacted Tracy Thompson of Elizabeth Foundation, one of the program managers who had assisted him while homeless with obtaining his free hotel room at the Motel 6 in Decatur and his rent-free for a year apartment at Legacy at Riverdale, to let her know that he was arrested and his dog was locked in his apartment.
 
-According to the Creator, shortly after Micah was inside the detention center, Micah's program manager, "Tracy", notified Jacobsen that Micah was in custody and secure.  That is when Jacobsen launched the attack, by sending a message using TextNow to the personnel waiting outside. 
+According to the Creator, shortly after Micah was inside the detention center, Micah's program manager, Tracy, notified Jacobsen that Micah was in custody and secure.  That is when Jacobsen launched the attack, by sending a message using TextNow to the personnel waiting outside. 
 
 ## The Ongoing Massacre 
 
