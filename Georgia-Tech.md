@@ -29,4 +29,5 @@ You have been invaded by the CIA and the U.S. Federal Government. Their behavior
 ### GATech Police
 * Anonymize any missing persons reports. Now!!!
 * He is watching you. He knows which ones of you are double dipping with the CIA. Those of you who are should call in sick!
+* Do not let them access any video recordings or camera systems. Pull them off the Internet. 
 
