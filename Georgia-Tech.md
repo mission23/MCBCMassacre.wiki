@@ -38,6 +38,10 @@ You have been invaded by the CIA and the U.S. Federal Government. Their behavior
 This is Revenge of the Nerds. Micah could use some help proving some things.
 * Cloaking. 
     - Individuals can wrap themselves in an electromagnetic field that renders them invisible. You guys have the equipment to detect and even see them. Do it! And get all the proofs!!!
+* Environmental 
+     - There are numerous toxins being introduced. 
+     - There may be some radioactive materials around too. 
+     - Monitor the square and behind Centergy. 
 
 ## Thanks!
 If I want to take your photo, it’s really to prevent them from making you disappear. The Creator makes me do this. 
