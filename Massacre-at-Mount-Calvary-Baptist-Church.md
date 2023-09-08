@@ -6,6 +6,8 @@ _“A massacre is the killing of a large number of people, especially those who 
 The article begins after the warnings. 
 ***
 # Warnings
+## GATech
+Anyone, especially students, on campus needs to see [this entry](https://github.com/Mission23/MCBCMassacre/wiki/Georgia-Tech).
 ## In-Person Contact
 The SotC advise you to not call (by phone) or go near the church for any reason until you have heard about the Mount Calvary Baptist Church Memorial Foundation and the SotC taking control of the church building and its surrounding property on the broadcast evening world news AND read about it here, not a moment before. Failure to take heed of this warning may result in your death.
 
