@@ -6,9 +6,9 @@ This is a special interest page for Georgia Tech. It is so that we can provide y
 You have been invaded by the CIA and the U.S. Federal Government. Their behavior is what many would consider “death throes.”
 
 ### Things To Do
-* Remain calm. 
-* You’ve done nothing wrong. 
+* Remain calm. You’ve done nothing wrong. 
 * Know that the Creator has this under control. 
+* Do not modify your beliefs. The Creator doesn’t mind what they are—-He does consider atheism a belief though, and some of you have actually turned it into a religion. 
 * Trust no one you didn’t know a week ago. 
 * DO NOT TAKE ANY GIGS that require you to “see someone, say something.” They are a mind control effort by the CIA and the pay is deadly. 
 * We’ve done this before, only the bad actors hate it. 
