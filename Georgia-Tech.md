@@ -10,6 +10,7 @@ You have been invaded by the CIA and the U.S. Federal Government. Their behavior
 * You’ve done nothing wrong. 
 * Know that the Creator has this under control. 
 * Trust no one you didn’t know a week ago. 
+* DO NOT TAKE ANY GIGS that require you to “see someone, say something.” They are a mind control effort by the CIA and the pay is deadly. 
 * We’ve done this before, only the bad actors hate it. 
 * Tell everybody what you see. 
 * Read and share [this](https://github.com/Mission23/MCBCMassacre/wiki/Massacre-at-Mount-Calvary-Baptist-Church). That’s what all of this is about. 
