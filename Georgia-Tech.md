@@ -49,6 +49,8 @@ When did my old office building get police stationed in the lobby?!?! His hand i
 
 Ask the FBI about shooting me. 
 
+The dangers to this campus are all the new people invading it trying to kill me. 
+
 ## Thanks!
 If I want to take your photo, it’s really to prevent them from making you disappear. The Creator makes me do this. 
 
