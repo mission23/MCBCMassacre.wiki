@@ -8,6 +8,9 @@ You have been invaded by the CIA and the U.S. Federal Government. Their behavior
 ### Things To Do
 * Remain calm. You’ve done nothing wrong. 
 * Know that the Creator has this under control. 
+* Stay clear of me. It’s a danger zone. We can meet later but I’m a moving target. 
+     - I’ll post a photo here of me and TomTom after quakes. I’ll look different. 
+     - Have you modified your playlists yet? See the wiki. 
 * Do not modify your beliefs. The Creator doesn’t mind what they are—-He does consider atheism a belief though, and some of you have actually turned it into a religion. 
 * Trust no one you didn’t know a week ago. 
 * DO NOT TAKE ANY GIGS that require you to “see someone, say something.” They are a mind control effort by the CIA and the pay is deadly. 
