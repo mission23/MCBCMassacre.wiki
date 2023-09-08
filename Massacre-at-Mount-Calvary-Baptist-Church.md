@@ -63,7 +63,9 @@ The city of Lexington spans every square inch of Fayette county. The location of
 
 ## The First Sunday
 
-The massacre started on Sunday April 2, 2023 when men and women of the CIA, led by Annie Jacobsen, executed an attack based on tactics written by Jacobsen in her book, _"Surprise, Kill, Vanish."_  A review of the book can be found on the CIA's [website](https://www.cia.gov/static/Review-Surprise-Kill-Vanish.pdf), a copy is stored in our repository and can be viewed [here](https://github.com/Mission23/MCBCMassacre/blob/base/assets/pdf/20180830_cia_review_surprise_kill_vanish.pdf).  The Creator says, “Much like _’Able Danger’_ was the blueprint for 9/11.  _’Surprise, Kill, Vanish’_ was the blueprint used by the CIA for the initial attach Mount Calvary Baptist Church on the first Sunday.”
+The massacre started on Sunday April 2, 2023 when men and women of the CIA, led by Annie Jacobsen, executed an attack based on tactics written by Jacobsen in her book, _"Surprise, Kill, Vanish."_  A review of the book can be found on the CIA's [website](https://www.cia.gov/static/Review-Surprise-Kill-Vanish.pdf), a copy is stored in our repository and can be viewed [here](https://github.com/Mission23/MCBCMassacre/blob/base/assets/pdf/20180830_cia_review_surprise_kill_vanish.pdf).  
+
+The Creator says, “Much like _’Able Danger’_ was the blueprint for 9/11.  _’Surprise, Kill, Vanish’_ was the blueprint used by the CIA for the initial attach Mount Calvary Baptist Church on the first Sunday.”
 
 ![IMG_0330](https://github.com/Mission23/MCBCMassacre/assets/140252803/348262e4-5f2d-4055-8157-9d12285435e4)
 
