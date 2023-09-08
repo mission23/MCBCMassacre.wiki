@@ -95,3 +95,10 @@ If I want to take your photo, it’s really to prevent them from making you disa
 
 Thanks to this guy who works at the book store tech shop. 
 ![IMG_0829](https://github.com/Mission23/MCBCMassacre/assets/140252803/abcaf87a-900f-4625-a5d0-db916ee80c0f)
+
+## Today I Learned 
+### Amazon
+Amazon is controlled by the CIA. 
+### Google
+Google is practically controlled by the NSA. 
+THIS EXPLAINS how they found my Google+ followers with no real names so easily. 
