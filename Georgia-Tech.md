@@ -31,3 +31,6 @@ You have been invaded by the CIA and the U.S. Federal Government. Their behavior
 * He is watching you. He knows which ones of you are double dipping with the CIA. Those of you who are should call in sick!
 * Do not let them access any video recordings or camera systems. Pull them off the Internet. 
 
+### Buzz Card Office
+* Do not issue a Buzz Card for Kelvin Eugene Williams. That’s Micah’s government name and the government has lookalikes and his ID. 
+
