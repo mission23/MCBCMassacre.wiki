@@ -34,3 +34,8 @@ You have been invaded by the CIA and the U.S. Federal Government. Their behavior
 ### Buzz Card Office
 * Do not issue a Buzz Card for Kelvin Eugene Williams. That’s Micah’s government name and the government has lookalikes and his ID. 
 
+## Thanks!
+If I want to take your photo, it’s really to prevent them from making you disappear. The Creator makes me do this. 
+
+Thanks to this guy who works at the book store tech shop. 
+![IMG_0829](https://github.com/Mission23/MCBCMassacre/assets/140252803/abcaf87a-900f-4625-a5d0-db916ee80c0f)
