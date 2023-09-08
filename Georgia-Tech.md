@@ -17,6 +17,8 @@ You have been invaded by the CIA and the U.S. Federal Government. Their behavior
 * If you hear booms, stay calm, He’s got this. 
 * If you see the military on the ground or in the sky, don’t worry. 
 * If you see non-Tech fake students, ignore them. Seriously, ignore them. Don’t talk to the CIA spooks!
+* IMMEDIATELY STOP USING WhatsApp, Telegram and Signal. Use Wire, the Creator only allows us to use it. 
+* Do not post anything on Facebook or Twitter about this situation. Use Wire. 
 
 ### For the IP Guys
 * Turn off AAA now and lose every fucking access log, etc for the past week. The Creator said, “Accidents happen you know?” 
