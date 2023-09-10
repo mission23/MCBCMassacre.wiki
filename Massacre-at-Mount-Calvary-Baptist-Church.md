@@ -31,14 +31,13 @@ We use the hashtag [#PrayToVerify](https://github.com/Mission23/Mission23/wiki/%
 * You are: 
      - Reading about a church that is located on Todds Road in Lexington, KY; or 
       - Reading anything about a church with “Mount Calvary” in its name in Lexington, KY; or 
-      - you are going to a wedding and funeral somewhere on Todds Road. 
+      - you are going to a wedding or funeral somewhere on Todds Road in Lexington, KY. 
 
 * You pray: 
       - “Heavenly Father, will you help and guide me.” 
 
 * How you may feel: 
-     - You suddenly hate everything about the website you’re on and you have the overwhelming desire to go to GitHub.Com then search for “Mount Calvary” EVEN THOUGH you’ve never been on that site and the front page says it’s about everything except churches. 
-     - Same as above. 
+     - You suddenly hate everything about the website you’re on and you have the overwhelming desire to go to github.com, then search for “Mount Calvary” EVEN THOUGH you’ve never been on that site and the front page says it’s about everything except churches. 
      - You suddenly feel like, “I need to mow the yard and I really don’t wanna see them like that.”
 
 * What should you do: 
@@ -47,6 +46,7 @@ We use the hashtag [#PrayToVerify](https://github.com/Mission23/Mission23/wiki/%
 
 Remember: No one on Earth can make you feel anything. No one.
 
+For example: 
 Micah and TomTom both say, “We got laundry to do. Why are none of you doing it??? A lot of truly dirty laundry. Just sitting there. We tell folks, maybe even try to guilt them with a tear. ITS STILL SITTING THERE. Why?”
 ***
  
