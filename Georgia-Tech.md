@@ -9,6 +9,8 @@ They gave me his ecclesiastical ring while boasting. They want it back, I cannot
 
 They have invaded Tech again today, I’m trying to stay right here on the square to keep them here. 
 
+Update: I was just kicked out of Barnes and Noble. 
+
 ## BOLO and Stay Away From
 ### This Backpack
 It could be the new trend. But today’s trend for me is that everyone wearing one HAS TRIED TO KILL ME. 
