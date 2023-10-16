@@ -1,7 +1,21 @@
 This is a special interest page for Georgia Tech. It is so that we can provide you with any information we think you need to know. 
 
-# Quake Warning
-This is ever of its kind that is gonna happen. There will be no damage. Let the world know!
+# They’re Back
+I am running around Midtown because I just don’t wanna live with the CIA who invaded my apartment posing as a friend. 
+
+They have admitted to killing at least the pastor at Mount Calvary, but we all know they could have written that off. They killed every inside and are still killing. 
+
+They gave me his ecclesiastical ring while boasting. They want it back, I cannot do that. 
+
+They have invaded Tech again today, I’m trying to stay right here on the square to keep them here. 
+
+## BOLO and Stay Away From
+### This Backpack
+It could be the new trend. But today’s trend for me is that everyone wearing one HAS TRIED TO KILL ME. 
+![IMG_0440](https://github.com/mission23/MCBCMassacre/assets/140252803/a328fb54-87a6-458c-b694-16f5da73d44e)
+
+
+# Older Stuffs
 
 ## Armageddon 
 “I never thought I would bring it to Georgia Tech. I was just trying to warn students they were in danger by taking a gig that seemed harmless enough,” said Micah. 
@@ -99,9 +113,4 @@ If I want to take your photo, it’s really to prevent them from making you disa
 Thanks to this guy who works at the book store tech shop. 
 ![IMG_0829](https://github.com/Mission23/MCBCMassacre/assets/140252803/abcaf87a-900f-4625-a5d0-db916ee80c0f)
 
-## Today I Learned 
-### Amazon
-Amazon is controlled by the CIA. 
-### Google
-Google is practically controlled by the NSA. 
-THIS EXPLAINS how they found my Google+ followers with no real names so easily. 
+
