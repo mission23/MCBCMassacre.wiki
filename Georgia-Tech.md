@@ -1,7 +1,9 @@
 This is a special interest page for Georgia Tech. It is so that we can provide you with any information we think you need to know. 
 
 # Reporting Findings
-Any students or faculty that looks into anything we report or request should work with their departments to create a pseudonym that is not linked to one person. Network/IT should support this by sharing the login and never sharing access details for emails, etc. 
+Any students or faculty that looks into anything we report or request should work with their departments to create a composite student/faculty member or use a pseudonym that is not linked to one person. 
+
+Network/IT should support this by sharing the login and never sharing access details for emails, etc. 
 
 Anonymity is highly recommended. 
 
