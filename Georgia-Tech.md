@@ -1,5 +1,12 @@
 This is a special interest page for Georgia Tech. It is so that we can provide you with any information we think you need to know. 
 
+# Reporting Findings
+Any students or faculty that looks into anything we report or request should work with their departments to create a pseudonym that is not linked to one person. Network/IT should support this by sharing the login and never sharing access details for emails, etc. 
+
+Anonymity is highly recommended. 
+
+Anyone who wants to simply share their findings with us should see the contact page. We only use Wire, He will not allow anything else. Use the profile linked on the contact page. We will report it and take the heat. We will give you credit when the story breaks. 
+
 # They’re Back
 I am running around Midtown because I just don’t wanna live with the CIA who invaded my apartment posing as a friend. 
 
